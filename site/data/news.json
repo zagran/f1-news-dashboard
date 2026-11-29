@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T01:48:13Z",
+  "generated_at": "2026-11-29T09:43:19Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,30 @@
   ],
   "items": [
     {
+      "id": "f1-a116265c8ccb",
+      "source": "f1",
+      "title": "Gasly identifies where Alpine are lacking in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+      "published": null,
+      "first_seen": "2026-11-29T09:43:19Z",
+      "author": null,
+      "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form.",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "therace-a3b0fd07604f",
+      "source": "therace",
+      "title": "'I teared up' - F1 drivers react to Marquez retirement bombshell",
+      "url": "https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/",
+      "published": "2026-11-29T09:05:00Z",
+      "first_seen": "2026-11-29T09:43:19Z",
+      "author": "Josh Suttill",
+      "summary": "Max Verstappen and other F1 drivers paid tribute to retiring MotoGP rider Marc Marquez",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1365396_HiRes.jpg",
+      "rank": 1
+    },
+    {
       "id": "f1-d75dc678c030",
       "source": "f1",
       "title": "What are the tyre strategy options for the Qatar Grand Prix?",
@@ -69,7 +93,7 @@
       "author": null,
       "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
       "image": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-9f60401e2127",
@@ -81,7 +105,7 @@
       "author": null,
       "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,.",
       "image": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-532d40530631",
@@ -93,7 +117,7 @@
       "author": null,
       "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
       "image": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f1-ed79b970f02e",
@@ -105,7 +129,7 @@
       "author": null,
       "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix.",
       "image": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "f1-b7453804cf31",
@@ -117,7 +141,7 @@
       "author": null,
       "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10.",
       "image": null,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "f1-1e91f2006897",
@@ -129,7 +153,7 @@
       "author": null,
       "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar.",
       "image": null,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "f1-40a3d3e5690e",
@@ -141,7 +165,7 @@
       "author": null,
       "summary": "Lando Norris has praised McLaren's Qualifying performance in Qatar but is doubtful the team can challenge Mercedes for victory on Sunday.",
       "image": null,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "f1-112bc8446f98",
@@ -153,7 +177,7 @@
       "author": null,
       "summary": "Charles Leclerc has identified what affected Ferrari’s pace as they were limited to P7 and P9 in Qualifying for the Qatar Grand Prix.",
       "image": null,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "f1-3c64d6220317",
@@ -165,7 +189,7 @@
       "author": null,
       "summary": "Max Verstappen believes that Red Bull are \"not quick enough\" ahead of the Qatar Grand Prix, with the Dutchman and team mate Isack Hadjar set to start on the third row of the grid.",
       "image": null,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-27663bde5ffd",
@@ -177,7 +201,7 @@
       "author": "Ben Anderson",
       "summary": "Two drivers who clashed during the previous F1 race in Las Vegas both have grid penalties for the Qatar GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456880_HiRes.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "sky-2d6ce53ed2bf",
@@ -201,19 +225,19 @@
       "author": "Ben Anderson",
       "summary": "Our winners and losers from qualifying in Qatar, where George Russell took pole",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/2307248815.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "therace-5fcefebf946b",
       "source": "therace",
-      "title": "The repeat weakness bigger than Antonelli’s Mercedes gripe",
+      "title": "The repeat weakness bigger than Antonelli's Mercedes gripe",
       "url": "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
       "published": "2026-11-28T21:34:02Z",
       "first_seen": "2026-11-29T01:48:13Z",
       "author": "Scott Mitchell-Malm",
       "summary": "Kimi Antonelli was frustrated at Mercedes in Qatar GP qualifying - but a repeat weakness cost him dearly.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457739_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "autosport-cf60f4d9a030",
@@ -249,7 +273,7 @@
       "author": "Jon Noble",
       "summary": "Charles Leclerc says Ferrari’s struggles in Qatar are down to a fundamental weakness on smooth F1 track surfaces",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457711_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-d5b635743b50",
@@ -262,18 +286,6 @@
       "summary": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix.",
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7419226.jpg?20261128203833=",
       "rank": 2
-    },
-    {
-      "id": "f1-af92df658acc",
-      "source": "f1",
-      "title": "Camara handed penalty after Qatar Qualifying incident",
-      "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
-      "published": null,
-      "first_seen": "2026-11-28T20:41:24Z",
-      "author": null,
-      "summary": "Haas' Rafael Camara is set to serve a penalty following an incident during Q2 of Qualifying for the Qatar Grand Prix.",
-      "image": null,
-      "rank": 10
     },
     {
       "id": "sky-f49d81a7e9e7",
@@ -309,7 +321,7 @@
       "author": "Ben Anderson",
       "summary": "George Russell beat Mercedes team-mate Kimi Antonelli to Qatar GP pole.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457477_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-91076f94dc6e",
@@ -345,7 +357,7 @@
       "author": "The Race Team",
       "summary": "All the results from the three qualifying segments at F1's 2026 Qatar GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457655_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "therace-d8854e0ee9fc",
@@ -357,7 +369,7 @@
       "author": "Jack Benyon",
       "summary": "Kimi Antonelli completed a hattrick of practice sweeps for Mercedes in Qatar.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456820_HiRes-1.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-4ed293529597",
@@ -429,7 +441,7 @@
       "author": "Jon Noble",
       "summary": "Hankook is preparing a bid to become F1’s official tyre supplier from 2029, The Race has learned. We've got more details on the already advanced programme",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457079_HiRes.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-35bd8a792a7a",
@@ -453,7 +465,7 @@
       "author": "Josh Suttill",
       "summary": "Mercedes has only won one of the last six races. So why's it looking so dominant in Qatar?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456923_HiRes-2.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-4deafcbfc5b9",
@@ -465,7 +477,7 @@
       "author": "Jon Noble",
       "summary": "Pirelli is evaluating if further precautions are needed for the Qatar Grand Prix after Friday practice.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456857_HiRes.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "therace-c6f381f095bb",
@@ -477,7 +489,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "The winners and losers from Friday practice for the 2026 Qatar Formula 1 Grand Prix.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457147_HiRes.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "sky-b04c6fc7f95a",
@@ -537,7 +549,7 @@
       "author": "Samarth Kanal",
       "summary": "Kimi Antonelli led Mercedes team-mate George Russell again on Friday as two red flags flew in an extended F1 FP2 session in Qatar",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456970_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "autosport-a154c2a150e3",
@@ -597,7 +609,7 @@
       "author": "Josh Suttill",
       "summary": "Williams team principal James Vowles has explained how the team breached the 2025 F1 cost cap rules.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456417_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "fia-52292c62d8d8",
@@ -633,18 +645,6 @@
       "author": "Ben Anderson",
       "summary": "New F1 world champion Kimi Antonelli comfortably set the pace in first practice in Qatar, despite failing to complete a clean quick lap on the softest tyre compound",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456820_HiRes.jpg",
-      "rank": 14
-    },
-    {
-      "id": "therace-5495a30c12ed",
-      "source": "therace",
-      "title": "F1 2026 Qatar Grand Prix practice results",
-      "url": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-practice-results/",
-      "published": "2026-11-27T14:33:27Z",
-      "first_seen": "2026-11-27T21:46:14Z",
-      "author": "The Race Team",
-      "summary": "All the practice session results from Formula 1's 2026 Qatar Grand Prix will appear here.",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456788_HiRes.jpg",
       "rank": 15
     },
     {
