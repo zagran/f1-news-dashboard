@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T00:36:16Z",
+  "generated_at": "2026-11-30T09:20:26Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,30 @@
   ],
   "items": [
     {
+      "id": "f1-798e9d61e8a0",
+      "source": "f1",
+      "title": "The true cost of Russell's race-losing damage in Qatar",
+      "url": "https://www.formula1.com/en/latest/article/the-true-cost-of-russells-race-losing-damage-in-qatar.1MJUQE9fUOGsCbYJMhSHhU",
+      "published": null,
+      "first_seen": "2026-11-30T09:20:26Z",
+      "author": null,
+      "summary": "Michael Lamonato breaks down the lost lap time after George Russell picked up car damage that hindered his victory chances in Qatar.",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "therace-a19a3d22a35c",
+      "source": "therace",
+      "title": "Leclerc hints Hamilton broke secretive new Ferrari racing rules",
+      "url": "https://www.the-race.com/formula-1/leclerc-hints-hamilton-broke-secretive-new-ferrari-racing-rules/",
+      "published": "2026-11-30T07:07:09Z",
+      "first_seen": "2026-11-30T09:20:26Z",
+      "author": "Josh Suttill",
+      "summary": "Charles Leclerc appeared to hint that he felt team-mate Lewis Hamilton didn't follow a pre-race agreement in Qatar",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458209_HiRes.jpg",
+      "rank": 1
+    },
+    {
       "id": "f1-84a8af87b549",
       "source": "f1",
       "title": "All the key moments from the 2026 Qatar Grand Prix",
@@ -69,7 +93,7 @@
       "author": null,
       "summary": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix.",
       "image": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-e899c0697a25",
@@ -81,7 +105,7 @@
       "author": null,
       "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
       "image": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-fb309dfdbe31",
@@ -93,7 +117,7 @@
       "author": null,
       "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
       "image": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f1-7adc9b89f2d3",
@@ -105,7 +129,7 @@
       "author": null,
       "summary": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
       "image": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "f1-13e8dd4e7847",
@@ -117,7 +141,7 @@
       "author": null,
       "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
       "image": null,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "f1-c049915820d4",
@@ -129,7 +153,7 @@
       "author": null,
       "summary": "Lewis Hamilton and Charles Leclerc ended the Qatar Grand Prix in sixth and seventh respectively, a result that secured P2 for Ferrari in the Constructors' Championship.",
       "image": null,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "f1-3ddb7ba986b5",
@@ -141,7 +165,7 @@
       "author": null,
       "summary": "McLaren’s Oscar Piastri maintained his record of finishing on the podium in every Qatar Grand Prix he has competed in.",
       "image": null,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "f1-9e80eda15d84",
@@ -153,7 +177,7 @@
       "author": null,
       "summary": "Max Verstappen and Isack Hadjar have detailed the damage which both suffered in the early stages of the Qatar Grand Prix, as neither Red Bull driver managed to reach the podium.",
       "image": null,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "f1-e36cf33a5ab1",
@@ -165,24 +189,12 @@
       "author": null,
       "summary": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes.",
       "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-65c972cad551",
-      "source": "f1",
-      "title": "Antonelli clarifies offer to hand Russell Qatar GP win",
-      "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
-      "published": null,
-      "first_seen": "2026-11-30T00:36:16Z",
-      "author": null,
-      "summary": "Although Kimi Antonelli beat George Russell to victory by a considerable margin in Qatar, he had initially been willing to let his team mate overtake him.",
-      "image": null,
       "rank": 10
     },
     {
       "id": "autosport-3485b4493d24",
       "source": "autosport",
-      "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
       "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/",
       "published": "2026-11-29T22:12:58Z",
       "first_seen": "2026-11-30T00:36:16Z",
@@ -201,7 +213,7 @@
       "author": "Matt Beer",
       "summary": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/SI202611290792_hires_jpeg_24bit_rgb.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "therace-7825582f9d73",
@@ -213,7 +225,7 @@
       "author": "Jack Benyon",
       "summary": "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456471_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "sky-4180c16d812d",
@@ -225,7 +237,7 @@
       "author": null,
       "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420135.jpg?20261129205731=",
-      "rank": 3
+      "rank": 1
     },
     {
       "id": "sky-98bc892d539b",
@@ -237,7 +249,7 @@
       "author": null,
       "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-lewis-hamilton-charles-leclerc_7420132.jpg?20261129205313=",
-      "rank": 4
+      "rank": 2
     },
     {
       "id": "sky-cf19b1cafc55",
@@ -273,7 +285,7 @@
       "author": "The Race Team",
       "summary": "Our winners and losers from the Qatar Grand Prix, where Mercedes had a dominant car but even that wasn't straightforward",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458178_HiRes-1.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "autosport-8569405cfaf3",
@@ -297,7 +309,7 @@
       "author": null,
       "summary": "Highlights from the 2026 Qatar Grand Prix.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7419877.jpg?20261129174516=",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "sky-f58a035bc420",
@@ -309,7 +321,7 @@
       "author": null,
       "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-george-russell_7420021.jpg?20261129185651=",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "therace-e1956888f078",
@@ -321,7 +333,7 @@
       "author": "Matt Beer",
       "summary": "F1 world champion Kimi Antonelli took what became an easy Qatar Grand Prix victory after Mercedes team-mate George Russell picked up damage",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458279_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-e2b8d805c4b6",
@@ -345,7 +357,7 @@
       "author": "The Race Team",
       "summary": "Results from the Formula 1 Qatar Grand Prix",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458248_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "sky-a4755e2c5206",
@@ -417,7 +429,7 @@
       "author": "Jon Noble",
       "summary": "Pirelli is standing firm with its Qatar GP maximum stint length despite concerns from F1 teams that the 27-lap limit may be a step too far",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456839_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "therace-2b435140b289",
@@ -429,7 +441,7 @@
       "author": "Gary Anderson",
       "summary": "Haas has belatedly been able to test its 2027 rear wing. Here's more on that plus Gary Anderson's verdict on F1 teams' various rotating designs",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Haas-RW-LSV-vs-Baku.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "therace-a3b0fd07604f",
@@ -441,7 +453,7 @@
       "author": "Josh Suttill",
       "summary": "Max Verstappen and other F1 drivers paid tribute to retiring MotoGP rider Marc Marquez",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1365396_HiRes.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-27663bde5ffd",
@@ -453,7 +465,7 @@
       "author": "The Race Team",
       "summary": "Two drivers who clashed during the previous F1 race in Las Vegas both have grid penalties for the Qatar GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456880_HiRes-1.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-0dee37930457",
@@ -465,7 +477,7 @@
       "author": "Ben Anderson",
       "summary": "Our winners and losers from qualifying in Qatar, where George Russell took pole",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/2307248815.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "therace-5fcefebf946b",
@@ -477,7 +489,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "Kimi Antonelli was frustrated at Mercedes in Qatar GP qualifying - but a repeat weakness cost him dearly.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457739_HiRes.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-cf60f4d9a030",
@@ -513,7 +525,7 @@
       "author": "Jon Noble",
       "summary": "Charles Leclerc says Ferrari’s struggles in Qatar are down to a fundamental weakness on smooth F1 track surfaces",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457711_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-d5b635743b50",
@@ -561,7 +573,7 @@
       "author": "Ben Anderson",
       "summary": "George Russell beat Mercedes team-mate Kimi Antonelli to Qatar GP pole.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457477_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-91076f94dc6e",
@@ -597,18 +609,6 @@
       "author": "The Race Team",
       "summary": "All the results from the three qualifying segments at F1's 2026 Qatar GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1457655_HiRes.jpg",
-      "rank": 14
-    },
-    {
-      "id": "therace-d8854e0ee9fc",
-      "source": "therace",
-      "title": "Antonelli and Mercedes sweep Qatar GP practice",
-      "url": "https://www.the-race.com/formula-1/antonelli-and-mercedes-sweep-qatar-gp-practice/",
-      "published": "2026-11-28T15:49:57Z",
-      "first_seen": "2026-11-28T20:41:24Z",
-      "author": "Jack Benyon",
-      "summary": "Kimi Antonelli completed a hattrick of practice sweeps for Mercedes in Qatar.",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456820_HiRes-1.jpg",
       "rank": 15
     },
     {
@@ -696,6 +696,18 @@
       "rank": 15
     },
     {
+      "id": "sky-c5e40e89530e",
+      "source": "sky",
+      "title": "Big spins and Verstappen-Hamilton near miss in dramatic Qatar practice",
+      "url": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
+      "published": "2026-11-27T18:26:00Z",
+      "first_seen": "2026-11-30T09:20:26Z",
+      "author": null,
+      "summary": "Highlights from Friday's practice sessions at the Qatar Grand Prix.",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-motorsport-f1_7418111.jpg?20261127182826=",
+      "rank": 20
+    },
+    {
       "id": "autosport-a154c2a150e3",
       "source": "autosport",
       "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
@@ -706,18 +718,6 @@
       "summary": "Kimi Antonelli has swept Friday's running at Formula 1's Qatar Grand Prix in Doha after topping a second practice session that was interrupted by two red flags. Second practice in the cooler evening conditions presented more relevant conditions ahead of Saturday's qualifying…",
       "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
       "rank": 14
-    },
-    {
-      "id": "sky-a6a292bbd8a9",
-      "source": "sky",
-      "title": "Antonelli completes Qatar Friday practice double for dominant Mercedes",
-      "url": "https://www.skysports.com/f1/news/12433/13617140/qatar-gp-kimi-antonelli-completes-friday-practice-double-as-mercedes-dominate-despite-red-flag-interruptions",
-      "published": "2026-11-27T18:20:00Z",
-      "first_seen": "2026-11-27T21:46:14Z",
-      "author": null,
-      "summary": "Kimi Antonelli topped his team-mate George Russell in both of Friday's practice sessions at the Qatar Grand Prix as Mercedes produced a dominant showing.",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-mercedes_7418112.jpg?20261127183024=",
-      "rank": 20
     },
     {
       "id": "autosport-c4e9ac497e35",
