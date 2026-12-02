@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T11:25:52Z",
+  "generated_at": "2026-12-02T09:16:56Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,210 @@
   ],
   "items": [
     {
+      "id": "f1-112c9d89acd0",
+      "source": "f1",
+      "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position.",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "f1-3bf1fd9087d8",
+      "source": "f1",
+      "title": "The 5 drivers most likely to win in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Our team look at the betting odds to find out who is most likely to win the 2026 season finale in Abu Dhabi.",
+      "image": null,
+      "rank": 2
+    },
+    {
+      "id": "f1-6bec9711eb85",
+      "source": "f1",
+      "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
+      "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Here are all the timings – along with all the additional information you need – for the 23nd Grand Prix weekend of the 2026 season from Abu Dhabi.",
+      "image": null,
+      "rank": 3
+    },
+    {
+      "id": "f1-659975e277c7",
+      "source": "f1",
+      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
+      "url": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "F1 TV analyst and former Renault F1 driver Jolyon Palmer explores whether Mercedes could have handled Russell's race differently, and whether Antonelli's radio calls represented a genuine offer.",
+      "image": null,
+      "rank": 4
+    },
+    {
+      "id": "f1-b3c64dee5b86",
+      "source": "f1",
+      "title": "5 unusual ways an F1 driver missed out on victory",
+      "url": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Debris underneath his car put paid to George Russell's victory hopes at the Qatar Grand Prix, but he isn't the first driver to lose out on a win through unusual circumstances.",
+      "image": null,
+      "rank": 5
+    },
+    {
+      "id": "f1-a4f5f7edbaa3",
+      "source": "f1",
+      "title": "Who impressed our Power Rankings judges in Qatar?",
+      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Find out who featured at the top of the Power Rankings table after the Qatar Grand Prix weekend.",
+      "image": null,
+      "rank": 6
+    },
+    {
+      "id": "f1-98e219ce06d6",
+      "source": "f1",
+      "title": "How Mercedes mastered the extreme variety of track conditions",
+      "url": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Mark Hughes and Giorgio Piola assess how Mercedes have adapted to different track environments in recent rounds.",
+      "image": null,
+      "rank": 7
+    },
+    {
+      "id": "f1-3a74b50f7954",
+      "source": "f1",
+      "title": "F1 drivers who won at least 10 Grands Prix in a single season",
+      "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
+      "published": null,
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Kimi Antonelli's victory last weekend in the Qatar Grand Prix was the latest success in a season where the young Italian has broken records and joined exclusive clubs.",
+      "image": null,
+      "rank": 8
+    },
+    {
+      "id": "therace-a4ef65440861",
+      "source": "therace",
+      "title": "Why Cadillac has key head start for its first F1 engine",
+      "url": "https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/",
+      "published": "2026-12-02T08:32:37Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": "Jon Noble",
+      "summary": "Cadillac will get an important headstart on its first F1 engine",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1457644_HiRes.jpg",
+      "rank": 1
+    },
+    {
+      "id": "sky-2eced6af8c81",
+      "source": "sky",
+      "title": "The Red Bull vs McLaren ‘showdown' worth millions and momentum",
+      "url": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
+      "published": "2026-12-02T06:00:00Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-max-verstappen_7421545.jpg?20261201160114=",
+      "rank": 1
+    },
+    {
+      "id": "therace-c4a2dd20c297",
+      "source": "therace",
+      "title": "What this major Liberty change really means for F1",
+      "url": "https://www.the-race.com/business/what-this-major-liberty-change-really-means-for-f1/",
+      "published": "2026-12-01T17:10:30Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": "Jon Noble",
+      "summary": "Did a recent major change at Liberty suggest it's lining F1 up for a sale? Actually, quite the opposite",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458269_HiRes.jpg",
+      "rank": 2
+    },
+    {
+      "id": "autosport-54a095acb6b7",
+      "source": "autosport",
+      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
+      "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/",
+      "published": "2026-12-01T17:00:38Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and…",
+      "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+      "rank": 1
+    },
+    {
+      "id": "sky-13bc6cd624db",
+      "source": "sky",
+      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
+      "url": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "published": "2026-12-01T16:36:00Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": null,
+      "image": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438=",
+      "rank": 4
+    },
+    {
+      "id": "therace-30e2ed96a451",
+      "source": "therace",
+      "title": "Honda's most confusing F1 reliability problem is back",
+      "url": "https://www.the-race.com/formula-1/hondas-most-confusing-f1-reliability-problem-is-back/",
+      "published": "2026-12-01T14:37:24Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": "Matt Beer",
+      "summary": "Honda has a final chance to sort its biggest 2026 Formula 1 reliability problem at the Abu Dhabi Grand Prix",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458403_HiRes.jpg",
+      "rank": 3
+    },
+    {
+      "id": "therace-31a7ec3c4f5b",
+      "source": "therace",
+      "title": "FIA reinforces procedures after Qatar grid running marshal scare",
+      "url": "https://www.the-race.com/formula-1/fia-reinforces-procedures-after-qatar-grid-running-marshal-scare/",
+      "published": "2026-12-01T14:06:52Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": "Jon Noble",
+      "summary": "The FIA has reinforced its start procedures after a marshal ran alongside cars up the Qatar GP grid",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Marshal-1.png",
+      "rank": 4
+    },
+    {
+      "id": "therace-eb50bf3404d6",
+      "source": "therace",
+      "title": "What time is F1's 2026 Abu Dhabi Grand Prix? Full weekend schedule",
+      "url": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/",
+      "published": "2026-12-01T12:49:59Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": "The Race Team",
+      "summary": "All the times you need to know for Formula 1's next race - the 2026 Abu Dhabi Grand Prix",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1391920_HiRes.jpg",
+      "rank": 5
+    },
+    {
+      "id": "autosport-87b68705d91a",
+      "source": "autosport",
+      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
+      "url": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/",
+      "published": "2026-12-01T11:50:32Z",
+      "first_seen": "2026-12-02T09:16:56Z",
+      "author": null,
+      "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari faced in getting the SF-26 into its…",
+      "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
+      "rank": 2
+    },
+    {
       "id": "f1-e287815de926",
       "source": "f1",
       "title": "Vote for 2026 Allwyn Global Community Award champion",
@@ -69,7 +273,7 @@
       "author": null,
       "summary": "Formula 1 fans can now vote for the 2026 F1 Allwyn Global Community Award champion, with seven charities from across the Grand Prix calendar in contention for the honour.",
       "image": null,
-      "rank": 1
+      "rank": 9
     },
     {
       "id": "autosport-fe0fa3b5243d",
@@ -81,7 +285,7 @@
       "author": null,
       "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "therace-a169edf20c7e",
@@ -93,7 +297,7 @@
       "author": "Josh Suttill",
       "summary": "Formula 1 drivers have called for changes to be made to the Qatar Grand Prix venue due to the extreme difficulty to overtake",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458381_HiRes-1.jpg",
-      "rank": 1
+      "rank": 6
     },
     {
       "id": "sky-bbd914fa22b8",
@@ -105,7 +309,7 @@
       "author": null,
       "summary": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lewis-hamilton_7420581.jpg?20261201095051=",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-37fdf63bc80e",
@@ -116,102 +320,6 @@
       "first_seen": "2026-11-30T22:48:23Z",
       "author": null,
       "summary": "Mike Seymour selects his winners and losers from the Qatar Grand Prix at the Lusail International Circuit.",
-      "image": null,
-      "rank": 2
-    },
-    {
-      "id": "f1-cb5e98d2ef3e",
-      "source": "f1",
-      "title": "Abu Dhabi Grand Prix betting guide and latest odds",
-      "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Our experts bring you all the important betting information you need before making your predictions for Yas Marina.",
-      "image": null,
-      "rank": 3
-    },
-    {
-      "id": "f1-3f6fba9a59c0",
-      "source": "f1",
-      "title": "The head-to-head battles to watch closely in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/the-head-to-head-betting-battles-to-watch-closely-at-the-abu-dhabi-grand-prix.3lNFWsYkCuGsj9ryUhLbcM",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "The World Championship titles may have already been handed out, but there is still plenty to race for heading to the Yas Marina Circuit.",
-      "image": null,
-      "rank": 4
-    },
-    {
-      "id": "f1-60b331bfa1f0",
-      "source": "f1",
-      "title": "5 betting lessons after Antonelli wins in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Formula 1’s youngest-ever World Champions stormed to another Grand Prix win, but what can bettors learn going into the final race of the 2026 season.",
-      "image": null,
-      "rank": 5
-    },
-    {
-      "id": "f1-aa4688923d11",
-      "source": "f1",
-      "title": "Bortoleto hopeful for Audi in championship after Qatar point",
-      "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Gabriel Bortoleto added to Audi's points tally with a P10 result in the Qatar Grand Prix, meaning that the team have closed in on rivals Haas in their championship fight.",
-      "image": null,
-      "rank": 6
-    },
-    {
-      "id": "f1-d1b258992d7c",
-      "source": "f1",
-      "title": "Qatar GP 'was far worse than we thought' for Alpine",
-      "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Franco Colapinto and Pierre Gasly have reflected on a tough Qatar Grand Prix for Alpine, with the latter driver suggesting \"it was far worse than we thought\".",
-      "image": null,
-      "rank": 7
-    },
-    {
-      "id": "f1-37f1710491e5",
-      "source": "f1",
-      "title": "Why Bearman believes Haas ‘threw away’ chance for Qatar points",
-      "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Ollie Bearman has explained how Haas’ strategy in Qatar cost him a place in the top 10.",
-      "image": null,
-      "rank": 8
-    },
-    {
-      "id": "f1-d6adbe00539d",
-      "source": "f1",
-      "title": "How an 'unfortunate sequence' hindered Red Bull in Qatar",
-      "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Red Bull boss Laurent Mekies has clarified how \"an unfortunate sequence\" during the Qatar Grand Prix impacted both Max Verstappen and Isack Hadjar.",
-      "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-03223ac2421b",
-      "source": "f1",
-      "title": "TAG Heuer retain Megan Bruce for 2027 F1 ACADEMY season",
-      "url": "https://www.formula1.com/en/latest/article/tag-heuer-retain-megan-bruce-for-2027-f1-academy-season.53BtKd6JXbzETbZzpG96Ho",
-      "published": null,
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Megan Bruce will be continuing with TAG Heuer for the 2027 F1 ACADEMY season.",
       "image": null,
       "rank": 10
     },
@@ -225,7 +333,7 @@
       "author": "Ben Anderson",
       "summary": "Even this deep into the 2026 F1 season, the Qatar GP kept some unresolved storylines alive - and exposed what some teams desperately need to fix",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/M659778.jpg",
-      "rank": 2
+      "rank": 7
     },
     {
       "id": "autosport-a9bd329169c1",
@@ -237,7 +345,7 @@
       "author": null,
       "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year…",
       "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "sky-82256138f15d",
@@ -249,7 +357,7 @@
       "author": null,
       "summary": "Kimi Antonelli won the Qatar Grand Prix by over half a minute as Mercedes produced an utterly dominant weekend at the Lusail International Circuit.",
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-kimi-antonelli_7420491.jpg?20261130122522=",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "therace-a07cf27e8f0f",
@@ -261,7 +369,7 @@
       "author": "Matt Beer",
       "summary": "Generous though it may have been, had Kimi Antonelli moved over for George Russell in F1's Qatar GP it would've been a big blemish on his title-winning season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458189_HiRes.jpg",
-      "rank": 3
+      "rank": 8
     },
     {
       "id": "therace-c2e4f4856737",
@@ -273,7 +381,7 @@
       "author": "Ben Anderson",
       "summary": "Edd Straw's handed the F1 tier list reins over to Ben Anderson this week - here's how he ranked the drivers at the Qatar GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458164_HiRes.jpg",
-      "rank": 4
+      "rank": 9
     },
     {
       "id": "sky-715f5449e8b9",
@@ -285,7 +393,7 @@
       "author": null,
       "summary": "The 2026 Formula 1 head-to-heads with all of the latest Qualifying, Sprint and Grand Prix scores in each of the 11 teams.",
       "image": "https://e2.365dm.com/26/03/1920x1080/skysports-f1-f1-2026-f1-field_7186813.jpg?20260309102551=",
-      "rank": 13
+      "rank": 15
     },
     {
       "id": "sky-b0fbdc99917d",
@@ -297,7 +405,7 @@
       "author": null,
       "summary": "The 2026 season comes to a close at the Yas Marina Circuit this weekend with the Abu Dhabi Grand Prix serving as your final fix of Formula 1 racing action until March.",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-abu-dhabi-gp-yas-marina-circuit_7360552.jpg?20260924182855=",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "therace-a83ceec19805",
@@ -309,7 +417,7 @@
       "author": "Jon Noble",
       "summary": "Toto Wolff has accused Cadillac's majority owner of being 'all show, no substance' as an old row is revived",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Qatar-Sunday-Thumb-003.jpg",
-      "rank": 5
+      "rank": 10
     },
     {
       "id": "sky-e790d20a694b",
@@ -321,7 +429,7 @@
       "author": null,
       "summary": "It felt business as usual for the Qatar Grand Prix a race many of us suspected would not happen.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420396.jpg?20261130102827=",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "autosport-c0b31d71e338",
@@ -333,7 +441,7 @@
       "author": null,
       "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same…",
       "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "therace-4bdd34c7b6d3",
@@ -345,7 +453,7 @@
       "author": "The Race Team",
       "summary": "The Race F1 Podcast asks whether world champion Kimi Antonelli would actually have handed Qatar GP victory over to Mercedes team-mate George Russell",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458336_HiRes.jpg",
-      "rank": 6
+      "rank": 11
     },
     {
       "id": "therace-a19a3d22a35c",
@@ -357,7 +465,7 @@
       "author": "Josh Suttill",
       "summary": "Charles Leclerc appeared to hint that he felt team-mate Lewis Hamilton didn't follow a pre-race agreement in Qatar",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458209_HiRes.jpg",
-      "rank": 7
+      "rank": 12
     },
     {
       "id": "autosport-3485b4493d24",
@@ -369,7 +477,7 @@
       "author": null,
       "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International…",
       "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "therace-c9e94b8eb33a",
@@ -381,7 +489,7 @@
       "author": "Matt Beer",
       "summary": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458261_HiRes.jpg",
-      "rank": 8
+      "rank": 13
     },
     {
       "id": "therace-7825582f9d73",
@@ -393,7 +501,7 @@
       "author": "Jack Benyon",
       "summary": "Is Lance Stroll about to miss the final race of the 2026 Formula 1 season for Aston Martin? And who is most likely to replace him?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456471_HiRes.jpg",
-      "rank": 9
+      "rank": 14
     },
     {
       "id": "sky-4180c16d812d",
@@ -405,7 +513,7 @@
       "author": null,
       "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420135.jpg?20261129205731=",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "sky-98bc892d539b",
@@ -417,7 +525,7 @@
       "author": null,
       "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-lewis-hamilton-charles-leclerc_7420132.jpg?20261129205313=",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "sky-cf19b1cafc55",
@@ -429,7 +537,7 @@
       "author": null,
       "summary": null,
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-arvid-lindblad_7420148.jpg?20261129211221=",
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "autosport-dda96b68529e",
@@ -441,7 +549,7 @@
       "author": null,
       "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris…",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "therace-ab86daa2ddf9",
@@ -453,7 +561,7 @@
       "author": "The Race Team",
       "summary": "Our winners and losers from the Qatar Grand Prix, where Mercedes had a dominant car but even that wasn't straightforward",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458178_HiRes-1.jpg",
-      "rank": 10
+      "rank": 15
     },
     {
       "id": "autosport-8569405cfaf3",
@@ -465,7 +573,7 @@
       "author": null,
       "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops…",
       "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "sky-bc904d2d9abc",
@@ -477,7 +585,7 @@
       "author": null,
       "summary": "Highlights from the 2026 Qatar Grand Prix.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7419877.jpg?20261129174516=",
-      "rank": 8
+      "rank": 10
     },
     {
       "id": "sky-f58a035bc420",
@@ -489,19 +597,7 @@
       "author": null,
       "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-george-russell_7420021.jpg?20261129185651=",
-      "rank": 6
-    },
-    {
-      "id": "therace-e1956888f078",
-      "source": "therace",
-      "title": "Antonelli dominates Qatar GP after unusual Russell damage",
-      "url": "https://www.the-race.com/formula-1/antonelli-dominates-qatar-gp-after-unusual-russell-damage/",
-      "published": "2026-11-29T17:37:17Z",
-      "first_seen": "2026-11-29T18:26:19Z",
-      "author": "Matt Beer",
-      "summary": "F1 world champion Kimi Antonelli took what became an easy Qatar Grand Prix victory after Mercedes team-mate George Russell picked up damage",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458279_HiRes.jpg",
-      "rank": 11
+      "rank": 8
     },
     {
       "id": "sky-e2b8d805c4b6",
@@ -513,19 +609,7 @@
       "author": null,
       "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-f1_7419858.jpg?20261129173508=",
-      "rank": 9
-    },
-    {
-      "id": "therace-bcedb71038fd",
-      "source": "therace",
-      "title": "F1 2026 Qatar Grand Prix race result",
-      "url": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/",
-      "published": "2026-11-29T17:31:25Z",
-      "first_seen": "2026-11-29T18:26:19Z",
-      "author": "The Race Team",
-      "summary": "Results from the Formula 1 Qatar Grand Prix",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458248_HiRes.jpg",
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "sky-a4755e2c5206",
@@ -537,7 +621,7 @@
       "author": null,
       "summary": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-george-russell-f1_7419812.jpg?20261129170513=",
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "sky-18833cfc8794",
@@ -549,7 +633,7 @@
       "author": null,
       "summary": "Lewis Hamilton was left confused after Ferrari stayed out during the VSC, followed by more disaster as Charles Leclerc got a slow stop in the pits.",
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-ferrari-f1_7419762.jpg?20261129163938=",
-      "rank": 14
+      "rank": 16
     },
     {
       "id": "sky-93088520f36c",
@@ -561,7 +645,7 @@
       "author": null,
       "summary": "George Russell holds the lead on the opening lap of the Qatar GP, as Lewis Hamilton gets past Charles Leclerc.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7419713.jpg?20261129161303=",
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "autosport-6e5db1de32ee",
@@ -573,7 +657,7 @@
       "author": null,
       "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when…",
       "image": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "autosport-76313d4c4c1e",
@@ -585,43 +669,7 @@
       "author": null,
       "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International…",
       "image": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
-      "rank": 8
-    },
-    {
-      "id": "therace-aee07b79db9b",
-      "source": "therace",
-      "title": "Calls to shorten Qatar GP stint-length limits resisted",
-      "url": "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
-      "published": "2026-11-29T11:09:47Z",
-      "first_seen": "2026-11-29T18:26:19Z",
-      "author": "Jon Noble",
-      "summary": "Pirelli is standing firm with its Qatar GP maximum stint length despite concerns from F1 teams that the 27-lap limit may be a step too far",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1456839_HiRes.jpg",
-      "rank": 13
-    },
-    {
-      "id": "therace-2b435140b289",
-      "source": "therace",
-      "title": "Gary Anderson's verdict on first 2027 flip-flop F1 wing",
-      "url": "https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/",
-      "published": "2026-11-29T09:57:41Z",
-      "first_seen": "2026-11-29T18:26:19Z",
-      "author": "Gary Anderson",
-      "summary": "Haas has belatedly been able to test its 2027 rear wing. Here's more on that plus Gary Anderson's verdict on F1 teams' various rotating designs",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Haas-RW-LSV-vs-Baku.jpg",
-      "rank": 14
-    },
-    {
-      "id": "therace-a3b0fd07604f",
-      "source": "therace",
-      "title": "'I teared up' - F1 drivers react to Marquez retirement bombshell",
-      "url": "https://www.the-race.com/formula-1/i-teared-up-f1-drivers-react-marc-marquez-retirement/",
-      "published": "2026-11-29T09:05:00Z",
-      "first_seen": "2026-11-29T09:43:19Z",
-      "author": "Josh Suttill",
-      "summary": "Max Verstappen and other F1 drivers paid tribute to retiring MotoGP rider Marc Marquez",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/GnG_1365396_HiRes.jpg",
-      "rank": 15
+      "rank": 10
     },
     {
       "id": "autosport-cf60f4d9a030",
@@ -633,7 +681,7 @@
       "author": null,
       "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again…",
       "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 9
+      "rank": 11
     },
     {
       "id": "sky-a0a526f782a2",
@@ -645,7 +693,7 @@
       "author": null,
       "summary": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position.",
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-george-russell-mercedes_7419131.jpg?20261128192021=",
-      "rank": 16
+      "rank": 18
     },
     {
       "id": "autosport-ac2b2f688011",
@@ -657,7 +705,7 @@
       "author": null,
       "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate…",
       "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "autosport-91076f94dc6e",
@@ -669,7 +717,7 @@
       "author": null,
       "summary": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha. On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead of the competition in every session over…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "sky-d8dc8568ee1f",
@@ -681,7 +729,7 @@
       "author": null,
       "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-qualifying-highlights_7419127.jpg?20261128191315=",
-      "rank": 15
+      "rank": 17
     },
     {
       "id": "autosport-4ed293529597",
@@ -693,7 +741,7 @@
       "author": null,
       "summary": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage. George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form…",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "autosport-6dde70355658",
@@ -705,7 +753,7 @@
       "author": null,
       "summary": "Although the framework announced last week establishes the key elements of Formula 1’s next power unit regulations – a 2.1-litre turbocharged V8 with a significantly reduced electrical component – many details still need to be worked out over the coming months. One of the key…",
       "image": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
-      "rank": 13
+      "rank": 15
     },
     {
       "id": "autosport-4a38522bc605",
@@ -717,7 +765,7 @@
       "author": null,
       "summary": "Williams' breach of Formula 1's cost cap regulations for the 2025 season was down to a difference in interpretation between its own finance team and the FIA adjudicators, relating to the company's restructure as the team moved assets into a new limited liability partnership. The…",
       "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-      "rank": 14
+      "rank": 16
     },
     {
       "id": "autosport-b1d2c3feeb4b",
@@ -729,7 +777,7 @@
       "author": null,
       "summary": "Every year, the Lusail International Circuit represents the biggest challenge on the Formula 1 calendar for its sole tyre supplier, Pirelli. It is precisely for that reason that a maximum stint length is once again in place this season, with the limit this time set at 27 laps…",
       "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg",
-      "rank": 15
+      "rank": 17
     },
     {
       "id": "autosport-35bd8a792a7a",
@@ -741,19 +789,7 @@
       "author": null,
       "summary": "It's another vivid demonstration of Formula 1's ever-growing global reach and popularity that another serious contender has emerged to bid for its exclusive tyre-supply contract. Pirelli took over from Bridgestone as F1's sole tyre supplier in 2011 and for much of its first…",
       "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
-      "rank": 16
-    },
-    {
-      "id": "sky-3e2ee3482213",
-      "source": "sky",
-      "title": "Audi lose appeal against Tsunoda over Italian GP aborted start",
-      "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "published": "2026-11-27T19:25:00Z",
-      "first_seen": "2026-11-26T20:48:29Z",
-      "author": null,
-      "summary": null,
-      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-f1-yuki-tsunoda-nico-hulkenberg_7344225.jpg?20260907125542=",
-      "rank": 20
+      "rank": 18
     },
     {
       "id": "autosport-a154c2a150e3",
@@ -765,7 +801,7 @@
       "author": null,
       "summary": "Kimi Antonelli has swept Friday's running at Formula 1's Qatar Grand Prix in Doha after topping a second practice session that was interrupted by two red flags. Second practice in the cooler evening conditions presented more relevant conditions ahead of Saturday's qualifying…",
       "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "rank": 17
+      "rank": 19
     },
     {
       "id": "autosport-c4e9ac497e35",
@@ -777,7 +813,7 @@
       "author": null,
       "summary": "More than two months after the Formula 1 race at Monza, the result of the Italian Grand Prix has finally been confirmed. Audi believed that Racing Bulls driver Yuki Tsunoda – who was given the opportunity to stand in following Isack Hadjar's wrist injury and Liam Lawson's…",
       "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-      "rank": 18
+      "rank": 20
     },
     {
       "id": "autosport-8c4100ced9f6",
@@ -789,7 +825,7 @@
       "author": null,
       "summary": "Formula 1 manufacturers will no longer be allowed to work on the current generation of power units from mid-2028, the FIA's single-seater director Nikolas Tombazis has revealed in an exclusive interview with Autosport. First revealed by Autosport over the Las Vegas Grand Prix…",
       "image": "https://cdn-1.motorsport.com/images/amp/YMXbRdK2/s6/arvid-lindblad-racing-bulls-la-2.jpg",
-      "rank": 19
+      "rank": 21
     },
     {
       "id": "fia-52292c62d8d8",
@@ -813,7 +849,7 @@
       "author": null,
       "summary": "Newly crowned world champion Kimi Antonelli has comfortably topped first practice at Formula 1's Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusail circuit. One week on from the high-speed drag race on the streets of Las…",
       "image": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 20
+      "rank": 22
     },
     {
       "id": "sky-02b90a02f823",
@@ -825,7 +861,7 @@
       "author": null,
       "summary": "George Russell says Lewis Hamilton is an equally \"ruthless competitor\" to Max Verstappen but that his former team-mate has \"incredible values, grace and dignity\".",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-max-verstappen-lewis-hamilton_7407677.jpg?20261127115739=",
-      "rank": 17
+      "rank": 19
     },
     {
       "id": "autosport-2233f8664ca4",
@@ -837,7 +873,7 @@
       "author": null,
       "summary": "With F1 close to signing off on the overarching tenets of its 2030 return to V8 power units, some of its leading drivers have fleshed out ideas of how to make those into a compelling product. F1 is set to move to all-new turbo V8 engines in 2030, with a smaller electric unit of…",
       "image": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg",
-      "rank": 21
+      "rank": 23
     },
     {
       "id": "autosport-06dca5df34f6",
@@ -849,7 +885,7 @@
       "author": null,
       "summary": "On his final lap of the Formula 1 Las Vegas Grand Prix, Fernando Alonso called it a day. The two-time world champion locked up at the end of the long straight before telling the team over the radio: “Box, box, broken engine.” In the media pen afterwards, the Spaniard reiterated…",
       "image": "https://cdn-1.motorsport.com/images/amp/YK15zBk0/s6/fernando-alonso-aston-martin-r.jpg",
-      "rank": 22
+      "rank": 24
     },
     {
       "id": "autosport-869de621b600",
@@ -861,7 +897,7 @@
       "author": null,
       "summary": "Few matters of day-to-day business in a Formula 1 weekend divide opinion as deeply as stewarding decisions, particularly their consistency. A vocal minority of drivers tend to dominate this debate while others pointedly avoid getting involved. The FIA leaned into this in its…",
       "image": "https://cdn-1.motorsport.com/images/amp/63QaD4b2/s6/gettyimages-2306409943.jpg",
-      "rank": 23
+      "rank": 25
     },
     {
       "id": "autosport-037cce117922",
@@ -873,7 +909,7 @@
       "author": null,
       "summary": "“My superpower was preparation.” This may not make for a fascinating storyline but perfectly encapsulates how Nico Rosberg surpassed Lewis Hamilton on his way the 2016 Formula 1 world title. You won’t often hear drivers downplay their natural ability, but 10 years on from his…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXyxz46/s6/nico-rosberg-mercedes.jpg",
-      "rank": 24
+      "rank": 26
     },
     {
       "id": "autosport-014ce735b0f8",
@@ -885,7 +921,7 @@
       "author": null,
       "summary": "Max Verstappen will be without his regular right-hand man Gianpiero Lambiase this weekend at the Lusail International Circuit. Red Bull had already opted for a rotation system for the latter part of this Formula 1 season, primarily to allow Tom Hart to settle into the role ahead…",
       "image": "https://cdn-1.motorsport.com/images/amp/YP74Zm42/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 25
+      "rank": 27
     },
     {
       "id": "sky-5096c1fdd3a3",
@@ -897,7 +933,7 @@
       "author": null,
       "summary": "Charles Leclerc has strongly denied suggestions he has a No 1 driver clause in his Ferrari contract.",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-charles-leclerc-lewis-hamilton_7399379.jpg?20261106184758=",
-      "rank": 18
+      "rank": 20
     },
     {
       "id": "autosport-1de0b8221a4b",
@@ -909,7 +945,7 @@
       "author": null,
       "summary": "Ferrari driver Lewis Hamilton says he is confident that he and team-mate Charles Leclerc will \"figure it out\" following their latest on-track skirmish at last week's Las Vegas Grand Prix. A fortnight on from a costly on-track incident fighting for the lead in Mexico, which drew…",
       "image": "https://cdn-1.motorsport.com/images/amp/2wlKzmeY/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "rank": 26
+      "rank": 28
     },
     {
       "id": "autosport-39d1cbec59b7",
@@ -921,7 +957,7 @@
       "author": null,
       "summary": "Charles Leclerc was left furious by those ‘questioning his integrity and love for Ferrari’ after yet another clash with Formula 1 team-mate Lewis Hamilton - having urged to find a “solution”. The Ferrari pair have been at loggerheads several times during the second half of the…",
       "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles-2.jpg",
-      "rank": 27
+      "rank": 29
     },
     {
       "id": "autosport-c79bc35c3712",
@@ -933,43 +969,7 @@
       "author": null,
       "summary": "Two years after their last major spat around this time of the year, George Russell and Max Verstappen clashed again last week in Las Vegas after an impeding incident in free practice. It infuriated the Briton, with Verstappen ruining the Mercedes driver's lap by passing him into…",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5AMMjY/s6/george-russell-mercedes-4.jpg",
-      "rank": 28
-    },
-    {
-      "id": "autosport-7097ff246087",
-      "source": "autosport",
-      "title": "F1 2027 grid: Who will be racing and where?",
-      "url": "https://www.autosport.com/f1/news/f1-2027-grid-who-will-be-racing-and-where/10847600/",
-      "published": "2026-11-26T12:13:37Z",
-      "first_seen": "2026-11-23T20:47:35Z",
-      "author": null,
-      "summary": "The 2027 Formula 1 grid is now complete following the announcement from Haas that it has retained star youngster Oliver Bearman. But the American squad is also the only team that is altering its driver pairing for next season, as many potentially enthralling storylines failed to…",
-      "image": "https://cdn-1.motorsport.com/images/amp/2GdKBmOY/s6/rafael-camara-haas-f1-team-lan-3.jpg",
-      "rank": 29
-    },
-    {
-      "id": "autosport-00c5cc6df934",
-      "source": "autosport",
-      "title": "Alonso to not let his age determine F1 retirement",
-      "url": "https://www.autosport.com/f1/news/alonso-to-not-let-age-determine-f1-retirement/10877846/",
-      "published": "2026-11-26T10:42:24Z",
-      "first_seen": "2026-11-26T11:46:02Z",
-      "author": null,
-      "summary": "Fernando Alonso says he will quit Formula 1 when he feels slow and he doesn’t need to be as fit as a football player to be competitive. Alonso is the most experienced driver in F1’s history, having competed in 23 seasons from 2001 to 2026, and the two-time champion has…",
-      "image": "https://cdn-1.motorsport.com/images/amp/6grQVmGY/s6/fernando-alonso-aston-martin-r-2.jpg",
       "rank": 30
-    },
-    {
-      "id": "sky-b8d7320fa2aa",
-      "source": "sky",
-      "title": "Bearman confirmed to stay at Haas for 2027",
-      "url": "https://www.skysports.com/f1/news/12433/13610208/oliver-bearman-to-remain-with-haas-for-2027-f1-season-after-new-contract-finally-agreed-ahead-of-qatar-gp",
-      "published": "2026-11-26T09:00:00Z",
-      "first_seen": "2026-11-26T11:46:02Z",
-      "author": null,
-      "summary": "Haas have confirmed Oliver Bearman will stay at the team for the 2027 Formula 1 season, after protracted contract talks resulted in a one-year extension.",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-oliver-bearman-haas_7416853.jpg?20261126103116=",
-      "rank": 19
     },
     {
       "id": "fia-bdb9fba0669e",
