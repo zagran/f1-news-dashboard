@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T11:16:20Z",
+  "generated_at": "2026-12-06T19:26:38Z",
   "sources": [
     {
       "key": "therace",
@@ -60,28 +60,340 @@
   ],
   "items": [
     {
-      "id": "f1-2db7e90582c6",
+      "id": "f1-f61256f01a2e",
       "source": "f1",
-      "title": "Formula 1 to race in Abu Dhabi through 2040",
-      "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+      "title": "5 betting lessons after Verstappen wins in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
       "published": null,
-      "first_seen": "2026-12-06T11:16:20Z",
+      "first_seen": "2026-12-06T19:26:38Z",
       "author": null,
-      "summary": "Formula 1 has announced it will continue to race in Abu Dhabi through to 2040 inclusive.",
+      "summary": "The 2026 season is over, but what can bettors learn from the season finale at the Yas Marina Circuit.",
       "image": null,
       "rank": 1
     },
     {
-      "id": "f1-58f6c1915e30",
+      "id": "f1-7464d2cea08c",
       "source": "f1",
-      "title": "McLaren share latest on how Lambiase will fit into team",
-      "url": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
+      "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
       "published": null,
-      "first_seen": "2026-12-06T11:16:20Z",
+      "first_seen": "2026-12-06T19:26:38Z",
       "author": null,
-      "summary": "McLaren have provided an update on Gianpiero Lambiase’s impending arrival from Red Bull, revealing that there is “a plan amongst us” for his transition, while dismissing “fake news” swirling around in the media.",
+      "summary": "The outcome of the Abu Dhabi Grand Prix has changed after McLaren's Lando Norris was hit with a post-race penalty.",
       "image": null,
       "rank": 2
+    },
+    {
+      "id": "f1-42085bb3d2a1",
+      "source": "f1",
+      "title": "P7 in standings 'best possible way to sign off' – Bearman",
+      "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
+      "image": null,
+      "rank": 3
+    },
+    {
+      "id": "f1-5e80ee7c4fdd",
+      "source": "f1",
+      "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+      "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
+      "image": null,
+      "rank": 4
+    },
+    {
+      "id": "f1-c7325201c8fb",
+      "source": "f1",
+      "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
+      "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
+      "image": null,
+      "rank": 5
+    },
+    {
+      "id": "f1-03590d89b25b",
+      "source": "f1",
+      "title": "Piastri shares mixed emotions after losing Abu Dhabi win",
+      "url": "https://www.formula1.com/en/latest/article/i-wish-it-ended-two-laps-earlier-piastri-shares-mixed-emotions-after-losing-abu-dhabi-win.1Zg0ubselQX71dgHzxpc4w",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Oscar Piastri has reflected on his Abu Dhabi Grand Prix performance after he lost out on victory thanks to a late overtake by Red Bull’s Max Verstappen.",
+      "image": null,
+      "rank": 6
+    },
+    {
+      "id": "f1-bd35dec59067",
+      "source": "f1",
+      "title": "Verstappen on why Abu Dhabi win brought ‘a lot of emotions’",
+      "url": "https://www.formula1.com/en/latest/article/im-incredibly-proud-of-that-verstappen-explains-why-abu-dhabi-win-brought-a-lot-of-emotions.2fxSkTkTU6U3PqD3TFNntx",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen rounded out the 2026 season with victory at the Abu Dhabi Grand Prix, a result that meant a lot to the Red Bull driver.",
+      "image": null,
+      "rank": 7
+    },
+    {
+      "id": "f1-022f40931af7",
+      "source": "f1",
+      "title": "Max Verstappen is your Abu Dhabi GP Driver of the Day",
+      "url": "https://www.formula1.com/en/latest/article/driver-of-the-day-unstoppable-verstappen-gets-your-abu-dhabi-vote.3hOixRnleIGEeeZM07bLOz",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen picks up the Driver of the Day vote for the 2026 Abu Dhabi Grand Prix.",
+      "image": null,
+      "rank": 8
+    },
+    {
+      "id": "f1-af800b0d5e60",
+      "source": "f1",
+      "title": "Verstappen storms to sensational victory in Abu Dhabi thriller",
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "A chaotic Abu Dhabi Grand Prix saw Max Verstappen seize his fifth victory of the 2026 season on the penultimate lap.",
+      "image": null,
+      "rank": 9
+    },
+    {
+      "id": "f1-a4ed44b22499",
+      "source": "f1",
+      "title": "Dunne crowned F2 champion as Ugochukwu claims maiden win",
+      "url": "https://www.formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k",
+      "published": null,
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Alexander Dunne secured the Formula 2 crown at the 2026 season finale in Abu Dhabi, which was won by Formula 3 graduate Ugo Ugochukwu.",
+      "image": null,
+      "rank": 10
+    },
+    {
+      "id": "therace-5434152fea98",
+      "source": "therace",
+      "title": "Winners and losers from F1's 2026 Abu Dhabi Grand Prix",
+      "url": "https://www.the-race.com/formula-1/winners-losers-f1-2026-abu-dhabi-grand-prix/",
+      "published": "2026-12-06T19:06:29Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Samarth Kanal",
+      "summary": "From a hero-to-zero drive to the TV direction, here's our biggest winners and losers from F1's season-ending Abu Dhabi GP",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202612060401_hires_jpeg_24bit_rgb.jpg",
+      "rank": 1
+    },
+    {
+      "id": "autosport-b92379076f8d",
+      "source": "autosport",
+      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/",
+      "published": "2026-12-06T17:51:59Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give…",
+      "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
+      "rank": 1
+    },
+    {
+      "id": "sky-ac88962fec80",
+      "source": "sky",
+      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
+      "url": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+      "published": "2026-12-06T17:50:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025=",
+      "rank": 3
+    },
+    {
+      "id": "therace-d0236bffd1d3",
+      "source": "therace",
+      "title": "McLaren loses third in F1 constructors' battle after Norris penalty",
+      "url": "https://www.the-race.com/formula-1/mclaren-loses-third-in-f1-constructors-battle-after-norris-penalty/",
+      "published": "2026-12-06T17:48:28Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Josh Suttill",
+      "summary": "McLaren has lost third place in the F1 constructors' championship to Red Bull after the Abu Dhabi Grand Prix stewards penalised Lando Norris post-race",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460617_HiRes-1.jpg",
+      "rank": 2
+    },
+    {
+      "id": "sky-8ee08003f4ec",
+      "source": "sky",
+      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
+      "url": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
+      "published": "2026-12-06T17:30:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7426397.jpg?20261206172220=",
+      "rank": 4
+    },
+    {
+      "id": "therace-b37368a12b49",
+      "source": "therace",
+      "title": "'I'm a pain for the team today' - Hadjar's slump explained",
+      "url": "https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained/",
+      "published": "2026-12-06T17:29:06Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Samarth Kanal",
+      "summary": "\"All the hard work goes away in the bin\" - Isack Hadjar couldn't hide his frustration at his slump from F1 pole position to eighth in the Abu Dhabi GP",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202612060374.jpg",
+      "rank": 3
+    },
+    {
+      "id": "sky-75dbd6a25e67",
+      "source": "sky",
+      "title": "Verstappen reveals final lap tears having promised family win after uncle's death",
+      "url": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
+      "published": "2026-12-06T16:40:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426329.jpg?20261206164001=",
+      "rank": 5
+    },
+    {
+      "id": "autosport-3e379319649a",
+      "source": "autosport",
+      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+      "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/",
+      "published": "2026-12-06T16:09:32Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the…",
+      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+      "rank": 2
+    },
+    {
+      "id": "therace-73ca4f4380a9",
+      "source": "therace",
+      "title": "Racing in Aston Martin 'borderline unsafe' this year - Alonso",
+      "url": "https://www.the-race.com/formula-1/alonso-says-racing-in-aston-martin-borderline-unsafe-in-2026/",
+      "published": "2026-12-06T16:08:22Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Valentin Khorounzhiy",
+      "summary": "Fernando Alonso says he is glad to see the back of his Honda-powered 2026 Aston Martin F1 car, as he found battling other cars \"borderline unsafe\"",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460488_HiRes.jpg",
+      "rank": 4
+    },
+    {
+      "id": "therace-24844e2eacca",
+      "source": "therace",
+      "title": "Verstappen dedicates Abu Dhabi GP victory to his late uncle",
+      "url": "https://www.the-race.com/extra/max-verstappen-dedicates-abu-dhabi-gp-f1-win-late-uncle/",
+      "published": "2026-12-06T16:01:47Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Fleur Mealing",
+      "summary": "The Red Bull driver revealed he had promised his family he would win in his late uncle's memory his sudden death earlier this week.",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202612060418.jpg",
+      "rank": 5
+    },
+    {
+      "id": "autosport-8cc046d0bfd4",
+      "source": "autosport",
+      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/",
+      "published": "2026-12-06T15:07:39Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar…",
+      "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
+      "rank": 3
+    },
+    {
+      "id": "sky-2bf39225dce7",
+      "source": "sky",
+      "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
+      "url": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
+      "published": "2026-12-06T15:06:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship.",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-skypad-f1_7426180.jpg?20261206151024=",
+      "rank": 6
+    },
+    {
+      "id": "sky-85d2849e4104",
+      "source": "sky",
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "url": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "published": "2026-12-06T15:00:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434=",
+      "rank": 1
+    },
+    {
+      "id": "therace-1cd246b568a5",
+      "source": "therace",
+      "title": "Verstappen wins Abu Dhabi GP, stewards decide McLaren-Red Bull fight",
+      "url": "https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight/",
+      "published": "2026-12-06T14:56:48Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "Valentin Khorounzhiy",
+      "summary": "Red Bull F1 driver Max Verstappen won a rollercoaster Abu Dhabi GP season finale with a pass on the penultimate lap",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460638_HiRes.jpg",
+      "rank": 6
+    },
+    {
+      "id": "sky-e838916662e4",
+      "source": "sky",
+      "title": "Abu Dhabi Grand Prix - Race highlights",
+      "url": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
+      "published": "2026-12-06T14:49:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426157.jpg?20261206145115=",
+      "rank": 2
+    },
+    {
+      "id": "autosport-a01e6b31663c",
+      "source": "autosport",
+      "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/",
+      "published": "2026-12-06T14:46:02Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race investigation. Verstappen swept past Piastri on the 57th tour…",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
+      "rank": 4
+    },
+    {
+      "id": "therace-9b5a356112d1",
+      "source": "therace",
+      "title": "F1 2026 Abu Dhabi Grand Prix race result",
+      "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/",
+      "published": "2026-12-06T14:37:42Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": "The Race Team",
+      "summary": "Full race result from the Abu Dhabi Grand Prix, the 23rd and final round of the 2026 F1 season",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460357_HiRes.jpg",
+      "rank": 7
+    },
+    {
+      "id": "sky-01103b88ec00",
+      "source": "sky",
+      "title": "How post-Abu Dhabi GP drama unfolded as Norris penalty costs McLaren third in championship",
+      "url": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+      "published": "2026-12-06T11:25:00Z",
+      "first_seen": "2026-12-06T19:26:38Z",
+      "author": null,
+      "summary": null,
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lando-norris_7426075.jpg?20261206135844=",
+      "rank": 8
     },
     {
       "id": "autosport-12a07171550d",
@@ -93,7 +405,7 @@
       "author": null,
       "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their…",
       "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-      "rank": 1
+      "rank": 5
     },
     {
       "id": "sky-e22104b3b7e7",
@@ -105,7 +417,7 @@
       "author": null,
       "summary": "Ireland's Alex Dunne was crowned Formula 2 champion after title rival Nikola Tsolov crashed out on the opening lap of the season-ending race in Abu Dhabi.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-champion_7425889.jpg?20261206104337=",
-      "rank": 2
+      "rank": 7
     },
     {
       "id": "autosport-59a691c36af0",
@@ -117,7 +429,7 @@
       "author": null,
       "summary": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040. Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting…",
       "image": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
-      "rank": 2
+      "rank": 6
     },
     {
       "id": "autosport-1394371eaf66",
@@ -129,7 +441,7 @@
       "author": null,
       "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed…",
       "image": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
-      "rank": 3
+      "rank": 7
     },
     {
       "id": "sky-3e2ee3482213",
@@ -141,7 +453,7 @@
       "author": null,
       "summary": null,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-verstappen-abu_7425858.jpg?20261206090947=",
-      "rank": 4
+      "rank": 9
     },
     {
       "id": "therace-a043ccf5b7e9",
@@ -152,8 +464,8 @@
       "first_seen": "2026-12-06T11:16:20Z",
       "author": "Josh Suttill",
       "summary": "Alpine Formula 1 junior Alex Dunne is the 2026 Formula 2 champion after Red Bull junior Nikola Tsolov retired on the opening lap of the Abu Dhabi title decider",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459363_HiRes.jpg",
-      "rank": 1
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460338_HiRes.jpg",
+      "rank": 8
     },
     {
       "id": "autosport-003ca494fdc5",
@@ -165,7 +477,7 @@
       "author": null,
       "summary": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren…",
       "image": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "autosport-f4bfee9879ce",
@@ -177,115 +489,19 @@
       "author": null,
       "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win. Fighting…",
       "image": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "rank": 5
+      "rank": 9
     },
     {
       "id": "therace-97106361db9e",
       "source": "therace",
-      "title": "'Dirty Money' - McLaren joins Cadillac F1 sale talk criticism",
+      "title": "'Dirty money' - McLaren joins Cadillac F1 sale talk criticism",
       "url": "https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale/",
       "published": "2026-12-06T08:07:19Z",
       "first_seen": "2026-12-06T11:16:20Z",
       "author": "Josh Suttill",
       "summary": "McLaren has joined Mercedes in criticising the rumoured sale of the Cadillac Formula 1 team's majority shareholding",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1430969_HiRes.jpg",
-      "rank": 2
-    },
-    {
-      "id": "f1-d643a42c9bea",
-      "source": "f1",
-      "title": "Our final Abu Dhabi Grand Prix betting predictions",
-      "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
-      "image": null,
-      "rank": 3
-    },
-    {
-      "id": "f1-02813abf2867",
-      "source": "f1",
-      "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
-      "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
-      "image": null,
-      "rank": 4
-    },
-    {
-      "id": "f1-391e5f8d70b7",
-      "source": "f1",
-      "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
-      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
-      "image": null,
-      "rank": 5
-    },
-    {
-      "id": "f1-ff5bbe671ba5",
-      "source": "f1",
-      "title": "What the teams said – Qualifying in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
-      "image": null,
-      "rank": 6
-    },
-    {
-      "id": "f1-55a73164ae7e",
-      "source": "f1",
-      "title": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
-      "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "Isack Hadjar’s charge to his maiden pole position ahead of the Abu Dhabi Grand Prix was received with enthusiasm across the Formula 1 paddock, not least by his fellow drivers.",
-      "image": null,
-      "rank": 7
-    },
-    {
-      "id": "f1-1919941c755a",
-      "source": "f1",
-      "title": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
-      "url": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2.",
-      "image": null,
-      "rank": 8
-    },
-    {
-      "id": "f1-c928cb169a59",
-      "source": "f1",
-      "title": "What To Watch For in the Abu Dhabi Grand Prix",
-      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
-      "image": null,
       "rank": 9
-    },
-    {
-      "id": "f1-68b5567eb4e1",
-      "source": "f1",
-      "title": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-      "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
-      "published": null,
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": null,
-      "summary": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively.",
-      "image": null,
-      "rank": 10
     },
     {
       "id": "therace-7eb9d7eb2733",
@@ -297,7 +513,7 @@
       "author": "Jon Noble",
       "summary": "Why did McLaren fade after a strong Friday in Abu Dhabi? How did Mercedes improve and did Ferrari make an under-the-radar step?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459835_HiRes.jpg",
-      "rank": 3
+      "rank": 10
     },
     {
       "id": "autosport-f568c2786c15",
@@ -309,7 +525,7 @@
       "author": null,
       "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship. Lando Norris had gone fastest in Friday's…",
       "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
-      "rank": 6
+      "rank": 10
     },
     {
       "id": "therace-47f0cd568e5c",
@@ -321,7 +537,7 @@
       "author": "Josh Suttill",
       "summary": "Max Verstappen has been beaten to pole position by his Red Bull team-mate for the first time since early 2023 - so how exactly did Isack Hadjar manage it?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202612050213-2-1.jpg",
-      "rank": 4
+      "rank": 11
     },
     {
       "id": "sky-4547c1c2148b",
@@ -333,7 +549,7 @@
       "author": null,
       "summary": "Isack Hadjar is hoping for a \"fun, clean fight\" as he starts on pole position in Formula 1 for the first time at the season-ending Abu Dhabi Grand Prix.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-kimi-antonelli_7425463.jpg?20261205180045=",
-      "rank": 1
+      "rank": 11
     },
     {
       "id": "therace-018955ebcacc",
@@ -345,7 +561,7 @@
       "author": "The Race Team",
       "summary": "Take a look at where every driver will start the final round of the 2026 F1 season, the Abu Dhabi GP",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459873_HiRes-1.jpg",
-      "rank": 5
+      "rank": 12
     },
     {
       "id": "therace-4a638b6502b0",
@@ -357,7 +573,7 @@
       "author": "Josh Suttill",
       "summary": "F1's newest first-time polesitter is unsurprisingly in our pick of Abu Dhabi GP qualifying winners and losers. But who else has joined him?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459946_HiRes.jpg",
-      "rank": 6
+      "rank": 13
     },
     {
       "id": "autosport-dba7f0b3e226",
@@ -369,7 +585,7 @@
       "author": null,
       "summary": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\". Marko left the team…",
       "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-      "rank": 7
+      "rank": 11
     },
     {
       "id": "sky-052c48fe5f93",
@@ -381,7 +597,7 @@
       "author": null,
       "summary": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425249.jpg?20261205162820=",
-      "rank": 7
+      "rank": 15
     },
     {
       "id": "sky-9f2b8c764349",
@@ -393,7 +609,7 @@
       "author": null,
       "summary": "Lewis Hamilton said he was \"elated\" for Isack Hadjar after the Red Bull driver claimed his maiden F1 pole position at the Abu Dhabi Grand Prix.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-isack-hadjar_7425279.jpg?20261205164056=",
-      "rank": 3
+      "rank": 12
     },
     {
       "id": "therace-62a5387e86c2",
@@ -405,7 +621,7 @@
       "author": "Samarth Kanal",
       "summary": "Isack Hadjar has his maiden pole position in F1 after leading all three parts of qualifying at the Abu Dhabi GP season finale",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460011_HiRes.jpg",
-      "rank": 7
+      "rank": 14
     },
     {
       "id": "sky-9cc1b0d6f749",
@@ -417,7 +633,7 @@
       "author": null,
       "summary": "Highlights from qualifying for the 2026 Abu Dhabi Grand Prix.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hadjar-f1_7425107.jpg?20261205152117=",
-      "rank": 5
+      "rank": 13
     },
     {
       "id": "autosport-7bac59ce40f5",
@@ -429,7 +645,7 @@
       "author": null,
       "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold off a late effort by Antonelli by one tenth in the final Q3…",
       "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "rank": 8
+      "rank": 12
     },
     {
       "id": "therace-88d2acdaf0ef",
@@ -441,7 +657,7 @@
       "author": "Josh Suttill",
       "summary": "Isack Hadjar took his first-ever pole position in Formula 1 in the Abu Dhabi season finale after dominating qualifying",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459832_HiRes.jpg",
-      "rank": 8
+      "rank": 15
     },
     {
       "id": "sky-bd2d55ee08a1",
@@ -453,7 +669,7 @@
       "author": null,
       "summary": "Isack Hadjar claimed the first pole position of his Formula 1 career after outperforming his Red Bull team-mate Max Verstappen in Abu Dhabi Grand Prix qualifying.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-isack-hadjar-red-bull_7425121.jpg?20261205152831=",
-      "rank": 6
+      "rank": 14
     },
     {
       "id": "sky-6e1ea0582879",
@@ -465,19 +681,7 @@
       "author": null,
       "summary": null,
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alex-dunne-f2-alpine_7425386.jpg?20261205172057=",
-      "rank": 8
-    },
-    {
-      "id": "therace-9310097a2981",
-      "source": "therace",
-      "title": "What happened in final F1 practice session of 2026",
-      "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/",
-      "published": "2026-12-05T11:48:11Z",
-      "first_seen": "2026-12-05T13:57:26Z",
-      "author": "Jack Cozens",
-      "summary": "Lando Norris kept McLaren on top at the Abu Dhabi Grand Prix by topping the final practice session of the 2026 F1 season",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459612_HiRes.jpg",
-      "rank": 9
+      "rank": 16
     },
     {
       "id": "autosport-530527adc513",
@@ -489,19 +693,7 @@
       "author": null,
       "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which…",
       "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
-      "rank": 9
-    },
-    {
-      "id": "therace-f0f043d8b507",
-      "source": "therace",
-      "title": "F1 2026 Abu Dhabi Grand Prix practice results",
-      "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/",
-      "published": "2026-12-05T11:35:00Z",
-      "first_seen": "2026-12-04T16:18:06Z",
-      "author": "The Race Team",
-      "summary": "Max Verstappen & Lando Norris were fastest in the Friday practice sessions for F1's season-ending Abu Dhabi Grand Prix",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459658_HiRes-1.jpg",
-      "rank": 10
+      "rank": 13
     },
     {
       "id": "sky-baceef9ff2af",
@@ -513,7 +705,7 @@
       "author": null,
       "summary": "Lando Norris gave McLaren a further boost on a weekend they are attempting to beat Red Bull to third place in the Constructors' Championship by setting the pace in third practice ahead of the final qualifying session of the season at the Abu Dhabi Grand Prix.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424815.jpg?20261205113220=",
-      "rank": 10
+      "rank": 17
     },
     {
       "id": "sky-debd7ee8c70e",
@@ -525,31 +717,7 @@
       "author": null,
       "summary": "George Russell takes a big spin during final practice at the Abu Dhabi GP.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-abu-dhabi-f1_7424807.jpg?20261205111226=",
-      "rank": 11
-    },
-    {
-      "id": "therace-218fbe02c61f",
-      "source": "therace",
-      "title": "Gary Anderson's verdict on Mercedes flip-flop wing",
-      "url": "https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/",
-      "published": "2026-12-05T10:15:36Z",
-      "first_seen": "2026-12-05T13:57:26Z",
-      "author": "Gary Anderson",
-      "summary": "Mercedes finally has its own version of a 'Macarena' revolving F1 rear wing. Gary Anderson inspects its design",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/highlightedcomparison-flap-flip-flop-Mercedes-close-abu-dhabi-1.jpg",
-      "rank": 11
-    },
-    {
-      "id": "therace-53da2c75a6d6",
-      "source": "therace",
-      "title": "Higher-deg tyres and two intermediates in Pirelli's 2027 F1 range",
-      "url": "https://www.the-race.com/formula-1/higher-degradation-tyres-two-intermediates-pirelli-f1-2027-range/",
-      "published": "2026-12-05T09:42:23Z",
-      "first_seen": "2026-12-05T13:57:26Z",
-      "author": "Jon Noble",
-      "summary": "Higher-degradation tyres, a new C6 soft compound, and two intermediates are key changes that Pirelli will introduce in F1 for 2027",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447684_HiRes--1-.jpg",
-      "rank": 12
+      "rank": 18
     },
     {
       "id": "autosport-e74daedf4e4f",
@@ -561,19 +729,7 @@
       "author": null,
       "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once…",
       "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg",
-      "rank": 10
-    },
-    {
-      "id": "therace-071854609e47",
-      "source": "therace",
-      "title": "How F1 2026 team-mates compared in qualifying",
-      "url": "https://www.the-race.com/formula-1/how-f1-2026-team-mates-are-comparing-in-qualifying/",
-      "published": "2026-12-05T08:49:00Z",
-      "first_seen": "2026-12-05T21:44:11Z",
-      "author": "The Race Team",
-      "summary": "The 2026 Formula 1 season will allow each driver to compare themselves to their team-mate in full qualifying trim up to 30 times",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/03/SI202603050143.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-e98b90f8412a",
@@ -585,7 +741,7 @@
       "author": null,
       "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound…",
       "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
-      "rank": 11
+      "rank": 15
     },
     {
       "id": "sky-ec8e16b6d6c7",
@@ -597,19 +753,7 @@
       "author": null,
       "summary": "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performance.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-audi-f1_7424754.png?20261205092146=",
-      "rank": 13
-    },
-    {
-      "id": "therace-e207e2962ca3",
-      "source": "therace",
-      "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-      "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
-      "published": "2026-12-04T18:33:22Z",
-      "first_seen": "2026-12-04T23:25:02Z",
-      "author": "Jon Noble",
-      "summary": "Right now, it looks like McLaren and Red Bull will be fighting for the Abu Dhabi GP win. Mercedes and Ferrari have work to do to join them",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459371_HiRes.jpg",
-      "rank": 14
+      "rank": 20
     },
     {
       "id": "autosport-dd1305df44bc",
@@ -621,19 +765,7 @@
       "author": null,
       "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri…",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "rank": 12
-    },
-    {
-      "id": "therace-0409c20c414e",
-      "source": "therace",
-      "title": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
-      "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
-      "published": "2026-12-04T16:37:19Z",
-      "first_seen": "2026-12-04T23:25:02Z",
-      "author": "Ben Anderson",
-      "summary": "Our winners and losers from the final Friday of F1 2026 in Abu Dhabi",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459319_HiRes.jpg",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "autosport-2220d6c33e2c",
@@ -645,7 +777,7 @@
       "author": null,
       "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize…",
       "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "rank": 13
+      "rank": 17
     },
     {
       "id": "sky-b47342f09002",
@@ -657,19 +789,7 @@
       "author": null,
       "summary": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-fred-vasseur-lewis_7424316.jpg?20261204152024=",
-      "rank": 12
-    },
-    {
-      "id": "sky-298edd54dcd0",
-      "source": "sky",
-      "title": "Abu Dhabi Grand Prix: Practice highlights",
-      "url": "https://www.skysports.com/watch/video/13619966/abu-dhabi-grand-prix-practice-highlights",
-      "published": "2026-12-04T14:14:00Z",
-      "first_seen": "2026-12-04T23:25:02Z",
-      "author": null,
-      "summary": "Highlights from Friday's practice sessions at the Abu Dhabi Grand Prix.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-abu-dhabi-grand-prix_7424252.jpg?20261204141731=",
-      "rank": 16
+      "rank": 19
     },
     {
       "id": "autosport-df12571dcea5",
@@ -681,31 +801,7 @@
       "author": null,
       "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening…",
       "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
-      "rank": 14
-    },
-    {
-      "id": "sky-8dbc3d57fb4f",
-      "source": "sky",
-      "title": "Mercedes mystified by lack of pace after upgrades experiment",
-      "url": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
-      "published": "2026-12-04T14:00:00Z",
-      "first_seen": "2026-12-04T23:25:02Z",
-      "author": null,
-      "summary": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar.",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-george-russell-mercedes_7424435.jpg?20261204174945=",
-      "rank": 14
-    },
-    {
-      "id": "sky-9085ae6fa0f5",
-      "source": "sky",
-      "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up",
-      "url": "https://www.skysports.com/f1/news/12433/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
-      "published": "2026-12-04T14:00:00Z",
-      "first_seen": "2026-12-04T16:18:06Z",
-      "author": null,
-      "summary": "Lando Norris edged Max Verstappen in Abu Dhabi Grand Prix second practice to give McLaren an early edge over Red Bull in the battle for third in the Constructors' Championship at the final round of the season.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424261.jpg?20261204142209=",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "autosport-ab2611d8f490",
@@ -717,19 +813,7 @@
       "author": null,
       "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International…",
       "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 15
-    },
-    {
-      "id": "sky-a7e8f7deeda8",
-      "source": "sky",
-      "title": "Verstappen sets stellar first practice pace in Abu Dhabi",
-      "url": "https://www.skysports.com/f1/news/12433/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
-      "published": "2026-12-04T10:30:00Z",
-      "first_seen": "2026-12-04T16:18:06Z",
-      "author": null,
-      "summary": "Max Verstappen set an impressive pace to top the first practice timesheet at Formula 1's season-ending Abu Dhabi Grand Prix.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7424010.jpg?20261204103302=",
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "autosport-2ed10a14c192",
@@ -741,19 +825,7 @@
       "author": null,
       "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in…",
       "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 16
-    },
-    {
-      "id": "sky-a7002202dacd",
-      "source": "sky",
-      "title": "Abu Dhabi GP: Stroll thumping steering wheel led to Piastri near-miss",
-      "url": "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
-      "published": "2026-12-04T08:30:00Z",
-      "first_seen": "2026-12-03T11:52:11Z",
-      "author": null,
-      "summary": null,
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lance-stroll-aston-martin_7423098.jpg?20261203075202=",
-      "rank": 18
+      "rank": 20
     },
     {
       "id": "autosport-5cc8752df2f3",
@@ -765,7 +837,7 @@
       "author": null,
       "summary": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes for 2027. F1 is moving towards a 60/40 split between the internal combustion engine and electrical…",
       "image": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
-      "rank": 17
+      "rank": 21
     },
     {
       "id": "autosport-a98d169363b0",
@@ -777,7 +849,7 @@
       "author": null,
       "summary": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part…",
       "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-      "rank": 18
+      "rank": 22
     },
     {
       "id": "autosport-631485e434c0",
@@ -789,7 +861,7 @@
       "author": null,
       "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio. Under the Verstappen Racing banner and in conjunction…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "rank": 19
+      "rank": 23
     },
     {
       "id": "autosport-3ee1e19d327a",
@@ -801,7 +873,7 @@
       "author": null,
       "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a…",
       "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "rank": 20
+      "rank": 24
     },
     {
       "id": "autosport-3b8cf692141a",
@@ -813,7 +885,7 @@
       "author": null,
       "summary": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be considering a sale of at least part of its stake in the squad, amid a…",
       "image": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
-      "rank": 21
+      "rank": 25
     },
     {
       "id": "autosport-a11b6104efdf",
@@ -825,7 +897,7 @@
       "author": null,
       "summary": "With both Formula 1 world titles already wrapped up, Mercedes can afford to dedicate part of its Abu Dhabi weekend to preparations for 2027. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina, as the Brackley squad seeks a clearer…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
-      "rank": 22
+      "rank": 26
     },
     {
       "id": "sky-9d17ebba92d2",
@@ -837,7 +909,7 @@
       "author": null,
       "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title.",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-monaco-gp-f1-2026_7353703.jpg?20260916134617=",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-d145768dee26",
@@ -849,7 +921,7 @@
       "author": null,
       "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to…",
       "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 23
+      "rank": 27
     },
     {
       "id": "autosport-cfc44085d872",
@@ -861,7 +933,7 @@
       "author": null,
       "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a…",
       "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
-      "rank": 24
+      "rank": 28
     },
     {
       "id": "autosport-5bb91b1c64fd",
@@ -873,7 +945,7 @@
       "author": null,
       "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world…",
       "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 25
+      "rank": 29
     },
     {
       "id": "autosport-54a095acb6b7",
@@ -885,66 +957,6 @@
       "author": null,
       "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "rank": 26
-    },
-    {
-      "id": "autosport-87b68705d91a",
-      "source": "autosport",
-      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
-      "url": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/",
-      "published": "2026-12-01T11:50:32Z",
-      "first_seen": "2026-12-02T09:16:56Z",
-      "author": null,
-      "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari faced in getting the SF-26 into its…",
-      "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
-      "rank": 27
-    },
-    {
-      "id": "autosport-fe0fa3b5243d",
-      "source": "autosport",
-      "title": "What would you like to ask Juan Pablo Montoya?",
-      "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/",
-      "published": "2026-12-01T10:07:47Z",
-      "first_seen": "2026-12-01T11:25:52Z",
-      "author": null,
-      "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he…",
-      "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
-      "rank": 28
-    },
-    {
-      "id": "autosport-a9bd329169c1",
-      "source": "autosport",
-      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-      "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/",
-      "published": "2026-11-30T14:56:30Z",
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year…",
-      "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
-      "rank": 29
-    },
-    {
-      "id": "sky-b0fbdc99917d",
-      "source": "sky",
-      "title": "Abu Dhabi GP: UK schedule and how to watch on Sky Sports",
-      "url": "https://www.skysports.com/f1/news/12433/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports",
-      "published": "2026-11-30T11:00:00Z",
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "The 2026 season comes to a close at the Yas Marina Circuit this weekend with the Abu Dhabi Grand Prix serving as your final fix of Formula 1 racing action until March.",
-      "image": "https://e0.365dm.com/26/09/1920x1080/skysports-abu-dhabi-gp-yas-marina-circuit_7360552.jpg?20260924182855=",
-      "rank": 19
-    },
-    {
-      "id": "autosport-c0b31d71e338",
-      "source": "autosport",
-      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/",
-      "published": "2026-11-30T10:36:11Z",
-      "first_seen": "2026-11-30T22:48:23Z",
-      "author": null,
-      "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same…",
-      "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
       "rank": 30
     },
     {
@@ -994,18 +1006,6 @@
       "summary": "Sport news Confirmed ahead of the 73rd Macau Grand Prix, the F4 Pirelli Scholarship is an extension of the long-standing partnership between the FIA and Pirelli that strives to showcase sporting excellence among drivers with potential for ongoing success. The scholarship will…",
       "image": null,
       "rank": 4
-    },
-    {
-      "id": "sky-34d74697a4ad",
-      "source": "sky",
-      "title": "Sky Sports and Audi's unique 'Flying Lap' track guide series",
-      "url": "https://www.skysports.com/f1/news/12433/13537118/sky-sports-and-audi-launch-flying-lap-series-in-unique-storytelling-experience-from-f1-race-tracks",
-      "published": "2026-05-02T16:21:00Z",
-      "first_seen": "2026-12-05T13:57:26Z",
-      "author": null,
-      "summary": null,
-      "image": "https://e1.365dm.com/26/05/1920x1080/skysports-formula-one-miami_7237109.jpg?20260502160238=",
-      "rank": 15
     }
   ]
 }
