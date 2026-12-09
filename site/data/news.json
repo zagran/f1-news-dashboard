@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T21:40:28Z",
+  "generated_at": "2026-12-09T06:19:01Z",
   "sources": [
     {
       "key": "therace",
@@ -59,6 +59,18 @@
     }
   ],
   "items": [
+    {
+      "id": "sky-737f622689c8",
+      "source": "sky",
+      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
+      "url": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
+      "published": "2026-12-09T06:00:00Z",
+      "first_seen": "2026-12-09T06:19:01Z",
+      "author": null,
+      "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414=",
+      "rank": 1
+    },
     {
       "id": "f1-c49fbed7bd5d",
       "source": "f1",
@@ -177,7 +189,7 @@
       "author": null,
       "summary": "McLaren have confirmed they have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7424261.jpg?20261204142209=",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "sky-099cf8ebb159",
@@ -189,7 +201,7 @@
       "author": null,
       "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7428120.jpg?20261208175048=",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "sky-88e7f08062e5",
@@ -201,7 +213,7 @@
       "author": null,
       "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339=",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-9d749b1a08d4",
@@ -261,7 +273,7 @@
       "author": null,
       "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7427136.jpg?20261207144512=",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-b97e2b9e8fd0",
@@ -297,7 +309,7 @@
       "author": null,
       "summary": null,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ella-hakkinen_7427689.jpg?20261208102552=",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-0d4d238e3b56",
@@ -381,7 +393,7 @@
       "author": null,
       "summary": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-zak-brown-mclaren_7427118.jpg?20261207141307=",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "sky-96bf8952b33e",
@@ -393,7 +405,7 @@
       "author": null,
       "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Foundation.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-2026-london-marathon_7427229.jpg?20261207163044=",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "sky-95e198689ad1",
@@ -405,7 +417,7 @@
       "author": null,
       "summary": "Watch Sky Sports F1's funniest moments of 2026!",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426364.jpg?20261206170148=",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "f1-0e89582d6a69",
@@ -429,7 +441,7 @@
       "author": null,
       "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams.",
       "image": "https://e2.365dm.com/26/03/1920x1080/skysports-f1-f1-2026-f1-field_7186813.jpg?20260309102551=",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "therace-2e7b80d9256f",
@@ -453,7 +465,7 @@
       "author": null,
       "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole event was vibrant.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-red-bull-mclaren_7427166.jpg?20261207150507=",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-37543b7a4bb8",
@@ -501,7 +513,7 @@
       "author": null,
       "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7427102.jpg?20261207135605=",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "sky-2b71f11dea33",
@@ -513,7 +525,7 @@
       "author": null,
       "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mclaren-lando-norris_7427005.jpg?20261207120458=",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "therace-89d313601e3a",
@@ -645,7 +657,7 @@
       "author": null,
       "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025=",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "sky-8ee08003f4ec",
@@ -657,7 +669,7 @@
       "author": null,
       "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7426397.jpg?20261206172220=",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "sky-75dbd6a25e67",
@@ -669,7 +681,7 @@
       "author": null,
       "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426329.jpg?20261206164001=",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-3e379319649a",
@@ -705,7 +717,7 @@
       "author": null,
       "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-skypad-f1_7426180.jpg?20261206151024=",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "sky-85d2849e4104",
@@ -717,18 +729,6 @@
       "author": null,
       "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434=",
-      "rank": 19
-    },
-    {
-      "id": "sky-e838916662e4",
-      "source": "sky",
-      "title": "Abu Dhabi Grand Prix - Race highlights",
-      "url": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
-      "published": "2026-12-06T14:49:00Z",
-      "first_seen": "2026-12-06T19:26:38Z",
-      "author": null,
-      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix.",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426157.jpg?20261206145115=",
       "rank": 20
     },
     {
@@ -789,7 +789,7 @@
       "author": null,
       "summary": null,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-mike-krack-aston-martin_7426984.jpg?20261207114612=",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "autosport-003ca494fdc5",
@@ -957,7 +957,7 @@
       "author": null,
       "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title.",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-monaco-gp-f1-2026_7353703.jpg?20260916134617=",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "fia-52292c62d8d8",
