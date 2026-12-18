@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T14:36:03Z",
+  "generated_at": "2026-12-18T19:26:00Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,42 @@
   ],
   "items": [
     {
+      "id": "f1-a34cddfa185f",
+      "source": "f1",
+      "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+      "published": null,
+      "first_seen": "2026-12-18T19:26:00Z",
+      "author": null,
+      "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "f1-4f893e6c248c",
+      "source": "f1",
+      "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
+      "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+      "published": null,
+      "first_seen": "2026-12-18T19:26:00Z",
+      "author": null,
+      "summary": "Your favourite race from the 2026 F1 season has been revealed.",
+      "image": null,
+      "rank": 2
+    },
+    {
+      "id": "therace-98b09243c8e0",
+      "source": "therace",
+      "title": "Cadillac F1 2030 engine factory opens in US",
+      "url": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
+      "published": "2026-12-18T19:00:09Z",
+      "first_seen": "2026-12-18T19:26:00Z",
+      "author": "Scott Mitchell-Malm",
+      "summary": "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/3_GMPPU_Defender-Way_Main-Lobby.jpg",
+      "rank": 1
+    },
+    {
       "id": "f1-bf0de2c929a0",
       "source": "f1",
       "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
@@ -69,7 +105,7 @@
       "author": null,
       "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
       "image": null,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "f1-5f2141a82ce4",
@@ -81,7 +117,7 @@
       "author": null,
       "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
       "image": null,
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "f1-2dab4c4270a4",
@@ -93,7 +129,7 @@
       "author": null,
       "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
       "image": null,
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "sky-3e2ee3482213",
@@ -117,7 +153,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1397098_HiRes.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "autosport-9cd5533bf563",
@@ -141,7 +177,7 @@
       "author": "Jon Noble",
       "summary": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-97e67c951e1f",
@@ -153,7 +189,7 @@
       "author": null,
       "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
       "image": null,
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "autosport-51df8dfc8104",
@@ -177,7 +213,7 @@
       "author": null,
       "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
       "image": null,
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "f1-0e9b83f32285",
@@ -189,7 +225,7 @@
       "author": null,
       "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
       "image": null,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "f1-6974a5a5c7f4",
@@ -201,7 +237,7 @@
       "author": null,
       "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
       "image": null,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "therace-5d397286eb8a",
@@ -213,7 +249,7 @@
       "author": "The Race Team",
       "summary": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-add58071f93a",
@@ -225,7 +261,7 @@
       "author": "Josh Suttill",
       "summary": "Colton Herta and Cadillac have rejected each other for the 2027 F1 season. So what does that mean for Cadillac's US F1 driver mission?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460339_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-13bc6cd624db",
@@ -381,30 +417,6 @@
       "author": null,
       "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
       "image": null,
-      "rank": 8
-    },
-    {
-      "id": "f1-5b0cc822dba4",
-      "source": "f1",
-      "title": "Ferrari name key qualities required for new Team Principal",
-      "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
-      "published": null,
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
-      "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-79fac5a3313a",
-      "source": "f1",
-      "title": "Why Antonelli felt his first win unlocked a new level",
-      "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
-      "published": null,
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
-      "image": null,
       "rank": 10
     },
     {
@@ -429,7 +441,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/abu-dhabi-gp-2026-friday-report03_c53b2891-d610-4273-b875-111d2a373695-1.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-782895d64db8",
@@ -477,7 +489,7 @@
       "author": "Samarth Kanal",
       "summary": "Cadillac Formula 1 team majority-owner Mark Walter's insurance companies are no longer the subject of investigation by the US Department of Justice",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458135_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-e0892c3093e9",
@@ -501,7 +513,7 @@
       "author": "Edd Straw",
       "summary": "Here's our definitive ranking of all 25 drivers to race in F1 2026 from worst to best",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1434339_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-a7f081036f35",
@@ -561,7 +573,7 @@
       "author": "Jack Cozens",
       "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1423439_HiRes.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-392a91597c86",
@@ -573,7 +585,7 @@
       "author": "Josh Suttill",
       "summary": "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459862_HiRes.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-c5981a7d24b6",
@@ -645,7 +657,7 @@
       "author": "Edd Straw",
       "summary": "Ferrari's big engine deficit is obscuring a very real victory of Fred Vasseur's tenure",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Spacesuit-CE-F1-MXGP-01-11-26-7504.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sky-181c1b83e437",
@@ -669,7 +681,7 @@
       "author": "Jon Noble",
       "summary": "After Fred Vasseur's sudden Ferrari exit, who will lead Ferrari now?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459724_HiRes.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "sky-fc283b07f03e",
@@ -693,7 +705,7 @@
       "author": "Josh Suttill",
       "summary": "Even if Fred Vasseur's position has looked precarious for some time, his sudden resignation as Ferrari F1 team principal is a huge decision",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/12-mexico-gp-2026-fri_212ceddb-b655-4784-ba11-7617a963fbaf.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "therace-220563e125d9",
@@ -705,7 +717,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "Fred Vasseur has resigned from Ferrari. Here's our take on the bombshell news",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1456412_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "therace-5b08d377371b",
@@ -717,7 +729,7 @@
       "author": "Josh Suttill",
       "summary": "Fred Vasseur has resigned as Ferrari’s Formula 1 team boss with immediate effect, citing \"personal reasons\"",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459787_HiRes.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-137b0d776682",
@@ -742,18 +754,6 @@
       "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534=",
       "rank": 9
-    },
-    {
-      "id": "therace-86e67f44295f",
-      "source": "therace",
-      "title": "'I was told I'd be an F1 driver' - Dunne's wild path to F2 title",
-      "url": "https://www.the-race.com/formula-1/i-was-told-id-be-an-f1-driver-dunnes-wild-path-to-f2-title/",
-      "published": "2026-12-14T08:39:29Z",
-      "first_seen": "2026-12-15T03:03:59Z",
-      "author": "Josh Suttill",
-      "summary": "Few drivers have had F1's doors open and close before them as much as F2's newest champion Alex Dunne",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460341_HiRes.jpg",
-      "rank": 15
     },
     {
       "id": "autosport-bc24c1b8ddf1",
