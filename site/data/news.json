@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T07:54:34Z",
+  "generated_at": "2026-12-18T14:36:03Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,78 @@
   ],
   "items": [
     {
+      "id": "f1-bf0de2c929a0",
+      "source": "f1",
+      "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+      "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+      "published": null,
+      "first_seen": "2026-12-18T14:36:03Z",
+      "author": null,
+      "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "f1-5f2141a82ce4",
+      "source": "f1",
+      "title": "Vasseur issues first reaction after Ferrari resignation",
+      "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+      "published": null,
+      "first_seen": "2026-12-18T14:36:03Z",
+      "author": null,
+      "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+      "image": null,
+      "rank": 2
+    },
+    {
+      "id": "f1-2dab4c4270a4",
+      "source": "f1",
+      "title": "Ferrari announce another senior departure after Vasseur exit",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+      "published": null,
+      "first_seen": "2026-12-18T14:36:03Z",
+      "author": null,
+      "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
+      "image": null,
+      "rank": 3
+    },
+    {
+      "id": "sky-3e2ee3482213",
+      "source": "sky",
+      "title": "Ferrari axe long-time senior figure days after Vasseur exit",
+      "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "published": "2026-12-18T14:00:00Z",
+      "first_seen": "2026-12-16T20:07:24Z",
+      "author": null,
+      "summary": null,
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matteo-togninalli_7436429.jpg?20261218110241=",
+      "rank": 1
+    },
+    {
+      "id": "therace-1013c45cc6c2",
+      "source": "therace",
+      "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
+      "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/",
+      "published": "2026-12-18T10:34:02Z",
+      "first_seen": "2026-12-18T14:36:03Z",
+      "author": "Jon Noble",
+      "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1397098_HiRes.jpg",
+      "rank": 1
+    },
+    {
+      "id": "autosport-9cd5533bf563",
+      "source": "autosport",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/",
+      "published": "2026-12-18T09:20:57Z",
+      "first_seen": "2026-12-18T14:36:03Z",
+      "author": null,
+      "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight…",
+      "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+      "rank": 1
+    },
+    {
       "id": "therace-4c69a4684fc9",
       "source": "therace",
       "title": "Audi to exploit F1's forgotten tech trick for 2027",
@@ -69,7 +141,7 @@
       "author": "Jon Noble",
       "summary": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-97e67c951e1f",
@@ -81,7 +153,7 @@
       "author": null,
       "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
       "image": null,
-      "rank": 1
+      "rank": 4
     },
     {
       "id": "autosport-51df8dfc8104",
@@ -93,7 +165,7 @@
       "author": null,
       "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-0129e3d670bc",
@@ -105,7 +177,7 @@
       "author": null,
       "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
       "image": null,
-      "rank": 2
+      "rank": 5
     },
     {
       "id": "f1-0e9b83f32285",
@@ -117,7 +189,7 @@
       "author": null,
       "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
       "image": null,
-      "rank": 3
+      "rank": 6
     },
     {
       "id": "f1-6974a5a5c7f4",
@@ -129,7 +201,7 @@
       "author": null,
       "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
       "image": null,
-      "rank": 4
+      "rank": 7
     },
     {
       "id": "therace-5d397286eb8a",
@@ -141,7 +213,7 @@
       "author": "The Race Team",
       "summary": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "therace-add58071f93a",
@@ -153,7 +225,7 @@
       "author": "Josh Suttill",
       "summary": "Colton Herta and Cadillac have rejected each other for the 2027 F1 season. So what does that mean for Cadillac's US F1 driver mission?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460339_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "sky-13bc6cd624db",
@@ -165,7 +237,7 @@
       "author": null,
       "summary": null,
       "image": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438=",
-      "rank": 6
+      "rank": 5
     },
     {
       "id": "autosport-20c31eff27cb",
@@ -177,7 +249,7 @@
       "author": null,
       "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "autosport-bc95aa0f1af0",
@@ -189,7 +261,7 @@
       "author": null,
       "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated…",
       "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "autosport-004f4403c185",
@@ -201,7 +273,7 @@
       "author": null,
       "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-c0b7998a8c94",
@@ -213,7 +285,7 @@
       "author": null,
       "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The…",
       "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-7273e2874514",
@@ -225,7 +297,7 @@
       "author": null,
       "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-1b4a4db14629",
@@ -237,7 +309,7 @@
       "author": null,
       "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was…",
       "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-c917c1e46b5a",
@@ -249,7 +321,7 @@
       "author": null,
       "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a…",
       "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-17da084ea7b4",
@@ -261,7 +333,7 @@
       "author": null,
       "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red…",
       "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-b231b4960f43",
@@ -273,7 +345,7 @@
       "author": null,
       "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With…",
       "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "autosport-091d18cf67dc",
@@ -285,7 +357,7 @@
       "author": null,
       "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently…",
       "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-b3fbb82900e7",
@@ -297,7 +369,7 @@
       "author": null,
       "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but returned to form after adopting Carbone Industrie…",
       "image": "https://cdn-1.motorsport.com/images/amp/2wlK48WY/s6/top-50-2026-dotcom10.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "f1-145505e845de",
@@ -309,7 +381,7 @@
       "author": null,
       "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
       "image": null,
-      "rank": 5
+      "rank": 8
     },
     {
       "id": "f1-5b0cc822dba4",
@@ -321,7 +393,7 @@
       "author": null,
       "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
       "image": null,
-      "rank": 6
+      "rank": 9
     },
     {
       "id": "f1-79fac5a3313a",
@@ -332,42 +404,6 @@
       "first_seen": "2026-12-16T20:07:24Z",
       "author": null,
       "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
-      "image": null,
-      "rank": 7
-    },
-    {
-      "id": "f1-50af8a24e58b",
-      "source": "f1",
-      "title": "F1 fashion picks for the Christmas wardrobe wish list",
-      "url": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
-      "published": null,
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it.",
-      "image": null,
-      "rank": 8
-    },
-    {
-      "id": "f1-70a011eab844",
-      "source": "f1",
-      "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
-      "url": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
-      "published": null,
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
-      "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-fe0869ec667c",
-      "source": "f1",
-      "title": "The ultimate F1 Christmas gift guide for 2026",
-      "url": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-      "published": null,
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
       "image": null,
       "rank": 10
     },
@@ -381,19 +417,7 @@
       "author": null,
       "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking for.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307=",
-      "rank": 1
-    },
-    {
-      "id": "sky-3e2ee3482213",
-      "source": "sky",
-      "title": "Ferrari announce 2027 car launch date and name",
-      "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "published": "2026-12-16T17:41:00Z",
-      "first_seen": "2026-12-16T20:07:24Z",
-      "author": null,
-      "summary": null,
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-charles-leclerc_7401655.jpg?20261108212932=",
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "therace-025c1ec5e70b",
@@ -405,7 +429,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/abu-dhabi-gp-2026-friday-report03_c53b2891-d610-4273-b875-111d2a373695-1.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-782895d64db8",
@@ -417,7 +441,7 @@
       "author": null,
       "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman…",
       "image": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-0f472a904c46",
@@ -429,7 +453,7 @@
       "author": null,
       "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-41c5981e8c31",
@@ -441,7 +465,7 @@
       "author": null,
       "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September.…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "therace-1646e06c2be1",
@@ -453,7 +477,7 @@
       "author": "Samarth Kanal",
       "summary": "Cadillac Formula 1 team majority-owner Mark Walter's insurance companies are no longer the subject of investigation by the US Department of Justice",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458135_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-e0892c3093e9",
@@ -465,7 +489,7 @@
       "author": null,
       "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate…",
       "image": "https://cdn-1.motorsport.com/images/amp/2GdwQvVY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "therace-8f44a43e5df7",
@@ -477,7 +501,7 @@
       "author": "Edd Straw",
       "summary": "Here's our definitive ranking of all 25 drivers to race in F1 2026 from worst to best",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1434339_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-a7f081036f35",
@@ -489,7 +513,7 @@
       "author": null,
       "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon…",
       "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "autosport-4f83f0d389ed",
@@ -501,7 +525,7 @@
       "author": null,
       "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his…",
       "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "autosport-7903a09f9e0b",
@@ -513,7 +537,7 @@
       "author": null,
       "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen -…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "sky-67b0afdf46ce",
@@ -525,7 +549,7 @@
       "author": null,
       "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806=",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "therace-9711ca60fe00",
@@ -537,7 +561,7 @@
       "author": "Jack Cozens",
       "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1423439_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "therace-392a91597c86",
@@ -549,7 +573,7 @@
       "author": "Josh Suttill",
       "summary": "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459862_HiRes.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-c5981a7d24b6",
@@ -561,7 +585,7 @@
       "author": null,
       "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo from 11-28…",
       "image": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "autosport-426d06313230",
@@ -573,7 +597,7 @@
       "author": null,
       "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four…",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "sky-1e028b8b10c0",
@@ -585,7 +609,7 @@
       "author": null,
       "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ferrari-lewis-hamilton_7433769.jpg?20261215140751=",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "autosport-16d181e72fe3",
@@ -597,7 +621,7 @@
       "author": null,
       "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the German brand then – which was made official one year later –…",
       "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "sky-503bd117e447",
@@ -609,7 +633,7 @@
       "author": null,
       "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154=",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "therace-af1957efd82a",
@@ -621,7 +645,7 @@
       "author": "Edd Straw",
       "summary": "Ferrari's big engine deficit is obscuring a very real victory of Fred Vasseur's tenure",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Spacesuit-CE-F1-MXGP-01-11-26-7504.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "sky-181c1b83e437",
@@ -645,7 +669,7 @@
       "author": "Jon Noble",
       "summary": "After Fred Vasseur's sudden Ferrari exit, who will lead Ferrari now?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459724_HiRes.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sky-fc283b07f03e",
@@ -669,7 +693,7 @@
       "author": "Josh Suttill",
       "summary": "Even if Fred Vasseur's position has looked precarious for some time, his sudden resignation as Ferrari F1 team principal is a huge decision",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/12-mexico-gp-2026-fri_212ceddb-b655-4784-ba11-7617a963fbaf.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "therace-220563e125d9",
@@ -681,7 +705,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "Fred Vasseur has resigned from Ferrari. Here's our take on the bombshell news",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1456412_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "therace-5b08d377371b",
@@ -693,7 +717,7 @@
       "author": "Josh Suttill",
       "summary": "Fred Vasseur has resigned as Ferrari’s Formula 1 team boss with immediate effect, citing \"personal reasons\"",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459787_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-137b0d776682",
@@ -705,7 +729,7 @@
       "author": null,
       "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto…",
       "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "sky-9bdde2bb52db",
@@ -729,7 +753,7 @@
       "author": "Josh Suttill",
       "summary": "Few drivers have had F1's doors open and close before them as much as F2's newest champion Alex Dunne",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460341_HiRes.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-bc24c1b8ddf1",
@@ -741,19 +765,7 @@
       "author": null,
       "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the…",
       "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-      "rank": 24
-    },
-    {
-      "id": "therace-4adb2f3f3a69",
-      "source": "therace",
-      "title": "Aston Martin splits with F1 sponsor after staff boycott report",
-      "url": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/",
-      "published": "2026-12-13T19:40:08Z",
-      "first_seen": "2026-12-14T06:36:59Z",
-      "author": "Samarth Kanal",
-      "summary": "The Aston Martin Formula 1 team has split with sponsor Ondas after a report that staff had left the team to boycott the commercial partnership",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459919_HiRes.jpg",
-      "rank": 15
+      "rank": 25
     },
     {
       "id": "autosport-a8b15b6af674",
@@ -765,7 +777,7 @@
       "author": null,
       "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company…",
       "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "autosport-8071cd8b60b7",
@@ -777,7 +789,7 @@
       "author": null,
       "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface…",
       "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "autosport-32cb1f0db8db",
@@ -789,7 +801,7 @@
       "author": null,
       "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The…",
       "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "autosport-b3b75317d6db",
@@ -801,7 +813,7 @@
       "author": null,
       "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the…",
       "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-      "rank": 28
+      "rank": 29
     },
     {
       "id": "sky-d9a0fb2135ab",
@@ -837,18 +849,6 @@
       "author": null,
       "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while…",
       "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
-      "rank": 29
-    },
-    {
-      "id": "autosport-200bd75f76fb",
-      "source": "autosport",
-      "title": "McLaren questions consistency in response to rejected right of review",
-      "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/",
-      "published": "2026-12-12T11:40:02Z",
-      "first_seen": "2026-12-13T02:09:20Z",
-      "author": null,
-      "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday, the FIA stewards handled McLaren's right of review petition…",
-      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
       "rank": 30
     },
     {
