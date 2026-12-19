@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T13:27:40Z",
+  "generated_at": "2026-12-19T17:46:46Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,18 @@
   ],
   "items": [
     {
+      "id": "f1-9e8d6cf27f2c",
+      "source": "f1",
+      "title": "Check out the best photos from Antonelli’s Imola homecoming",
+      "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
+      "published": null,
+      "first_seen": "2026-12-19T17:46:46Z",
+      "author": null,
+      "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
+      "image": null,
+      "rank": 1
+    },
+    {
       "id": "f1-f1b57f2d9071",
       "source": "f1",
       "title": "Whatever happened to these one-time Grand Prix racers?",
@@ -69,7 +81,7 @@
       "author": null,
       "summary": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
       "image": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "therace-e489a1f092d0",
@@ -105,7 +117,7 @@
       "author": null,
       "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
       "image": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-4f893e6c248c",
@@ -117,7 +129,7 @@
       "author": null,
       "summary": "Your favourite race from the 2026 F1 season has been revealed.",
       "image": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-98b09243c8e0",
@@ -141,7 +153,7 @@
       "author": null,
       "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
       "image": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "f1-5f2141a82ce4",
@@ -153,7 +165,7 @@
       "author": null,
       "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
       "image": null,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "f1-2dab4c4270a4",
@@ -165,7 +177,7 @@
       "author": null,
       "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
       "image": null,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "sky-3e2ee3482213",
@@ -225,7 +237,7 @@
       "author": null,
       "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
       "image": null,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-51df8dfc8104",
@@ -249,7 +261,7 @@
       "author": null,
       "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
       "image": null,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "f1-0e9b83f32285",
@@ -260,18 +272,6 @@
       "first_seen": "2026-12-17T14:48:05Z",
       "author": null,
       "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
-      "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-6974a5a5c7f4",
-      "source": "f1",
-      "title": "The biggest F1 betting upsets in 2026",
-      "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
-      "published": null,
-      "first_seen": "2026-12-17T14:48:05Z",
-      "author": null,
-      "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
       "image": null,
       "rank": 10
     },
