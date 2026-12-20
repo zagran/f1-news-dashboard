@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T20:46:40Z",
+  "generated_at": "2026-12-20T09:38:18Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,18 @@
   ],
   "items": [
     {
+      "id": "therace-cefea28396a4",
+      "source": "therace",
+      "title": "Why Colton Herta failed to crack F1",
+      "url": "https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/",
+      "published": "2026-12-20T09:33:50Z",
+      "first_seen": "2026-12-20T09:38:18Z",
+      "author": "Josh Suttill",
+      "summary": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1416235_HiRes.jpg",
+      "rank": 1
+    },
+    {
       "id": "f1-80a4a0621856",
       "source": "f1",
       "title": "Which drivers made the most profit for bettors in 2026?",
@@ -105,7 +117,7 @@
       "author": "Samarth Kanal",
       "summary": "There's something personal in Lando Norris's F2 return with his own team. But it might also mark the start of a gold rush, as junior racing bosses tell The Race",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/HVtaUxVWMAER1oS--1-.jpeg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "autosport-8e63a2ccbb3f",
@@ -153,7 +165,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/3_GMPPU_Defender-Way_Main-Lobby.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-bf0de2c929a0",
@@ -213,7 +225,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1397098_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "autosport-9cd5533bf563",
@@ -237,7 +249,7 @@
       "author": "Jon Noble",
       "summary": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "f1-97e67c951e1f",
@@ -285,7 +297,7 @@
       "author": "The Race Team",
       "summary": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "therace-add58071f93a",
@@ -297,7 +309,7 @@
       "author": "Josh Suttill",
       "summary": "Colton Herta and Cadillac have rejected each other for the 2027 F1 season. So what does that mean for Cadillac's US F1 driver mission?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460339_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "sky-13bc6cd624db",
@@ -465,7 +477,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/abu-dhabi-gp-2026-friday-report03_c53b2891-d610-4273-b875-111d2a373695-1.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-782895d64db8",
@@ -513,7 +525,7 @@
       "author": "Samarth Kanal",
       "summary": "Cadillac Formula 1 team majority-owner Mark Walter's insurance companies are no longer the subject of investigation by the US Department of Justice",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458135_HiRes.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-e0892c3093e9",
@@ -537,7 +549,7 @@
       "author": "Edd Straw",
       "summary": "Here's our definitive ranking of all 25 drivers to race in F1 2026 from worst to best",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1434339_HiRes.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-a7f081036f35",
@@ -597,7 +609,7 @@
       "author": "Jack Cozens",
       "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1423439_HiRes.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "therace-392a91597c86",
@@ -609,7 +621,7 @@
       "author": "Josh Suttill",
       "summary": "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459862_HiRes.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-c5981a7d24b6",
@@ -681,7 +693,7 @@
       "author": "Edd Straw",
       "summary": "Ferrari's big engine deficit is obscuring a very real victory of Fred Vasseur's tenure",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/Spacesuit-CE-F1-MXGP-01-11-26-7504.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-181c1b83e437",
@@ -705,7 +717,7 @@
       "author": "Jon Noble",
       "summary": "After Fred Vasseur's sudden Ferrari exit, who will lead Ferrari now?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459724_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "sky-fc283b07f03e",
@@ -729,18 +741,6 @@
       "author": "Josh Suttill",
       "summary": "Even if Fred Vasseur's position has looked precarious for some time, his sudden resignation as Ferrari F1 team principal is a huge decision",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/12-mexico-gp-2026-fri_212ceddb-b655-4784-ba11-7617a963fbaf.jpg",
-      "rank": 14
-    },
-    {
-      "id": "therace-220563e125d9",
-      "source": "therace",
-      "title": "Our verdict on Vasseur's sudden Ferrari F1 exit",
-      "url": "https://www.the-race.com/formula-1/our-verdict-on-fred-vasseur-sudden-ferrari-f1-exit/",
-      "published": "2026-12-14T10:32:50Z",
-      "first_seen": "2026-12-15T03:03:59Z",
-      "author": "Scott Mitchell-Malm",
-      "summary": "Fred Vasseur has resigned from Ferrari. Here's our take on the bombshell news",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1456412_HiRes.jpg",
       "rank": 15
     },
     {
