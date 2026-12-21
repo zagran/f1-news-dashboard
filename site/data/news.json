@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T15:29:52Z",
+  "generated_at": "2026-12-21T08:20:23Z",
   "sources": [
     {
       "key": "therace",
@@ -59,6 +59,18 @@
     }
   ],
   "items": [
+    {
+      "id": "sky-2c7383a224ab",
+      "source": "sky",
+      "title": "Who are pundits' F1 driver and team boss of the year?",
+      "url": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "published": "2026-12-21T06:00:00Z",
+      "first_seen": "2026-12-21T08:20:23Z",
+      "author": null,
+      "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-drivers-group_7436220.jpg?20261217234727=",
+      "rank": 1
+    },
     {
       "id": "f1-8199b57d5731",
       "source": "f1",
@@ -249,7 +261,7 @@
       "author": null,
       "summary": null,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-matteo-togninalli_7436429.jpg?20261218110241=",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "therace-1013c45cc6c2",
@@ -333,7 +345,7 @@
       "author": null,
       "summary": null,
       "image": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438=",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-20c31eff27cb",
@@ -477,7 +489,7 @@
       "author": null,
       "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking for.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307=",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "therace-025c1ec5e70b",
@@ -609,7 +621,7 @@
       "author": null,
       "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806=",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-9711ca60fe00",
@@ -669,7 +681,7 @@
       "author": null,
       "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ferrari-lewis-hamilton_7433769.jpg?20261215140751=",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-16d181e72fe3",
@@ -693,7 +705,7 @@
       "author": null,
       "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154=",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "therace-af1957efd82a",
@@ -717,7 +729,7 @@
       "author": null,
       "summary": "Ferrari drivers Lewis Hamilton and Charles Leclerc will be \"shocked\" by Fred Vasseur's sudden departure from his role as team principal, according to Martin Brundle.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7433399.jpg?20261214214447=",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-9bb2c271b09f",
@@ -741,7 +753,7 @@
       "author": null,
       "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635=",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "therace-5a3ab7d76c9d",
@@ -777,7 +789,7 @@
       "author": null,
       "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\".",
       "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ferrari-frederic-vasseur_7363897.jpg?20260929110534=",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-bc24c1b8ddf1",
@@ -837,7 +849,7 @@
       "author": null,
       "summary": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-antonelli-f1_7431313.jpg?20261212154309=",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "sky-0978101253bb",
@@ -849,7 +861,7 @@
       "author": null,
       "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-kimi-antonelli_7431233.jpg?20261212150358=",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sky-e344e7a8f15e",
@@ -861,7 +873,7 @@
       "author": null,
       "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-lando-norris_7396808.jpg?20261104122757=",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-1d21297d9130",
@@ -873,7 +885,7 @@
       "author": null,
       "summary": "Aston Martin have signed Jonathan Wheatley as their new team principal from January.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jonathan-wheatley_7429859.jpg?20261210164751=",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "sky-5355786f89b4",
@@ -885,7 +897,7 @@
       "author": null,
       "summary": "The FIA has revealed fresh details of the engines that Formula 1 will run from 2030 after the return of V8s was rubber-stamped by the World Motor Sport Council.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758=",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "sky-671669ceb4c8",
@@ -897,7 +909,7 @@
       "author": null,
       "summary": "Fernando Alonso says he still considers himself to be among the top three drivers in Formula 1 and has revealed who he considers to be his strongest rivals on the current grid.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-fernando-alonso-aston-martin_7427215.jpg?20261207161242=",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "fia-07368ed08bfb",
@@ -921,7 +933,7 @@
       "author": null,
       "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7428957.jpg?20261209163025=",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "sky-737f622689c8",
@@ -933,7 +945,7 @@
       "author": null,
       "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414=",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "sky-099cf8ebb159",
@@ -945,7 +957,7 @@
       "author": null,
       "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7428120.jpg?20261208175048=",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "sky-88e7f08062e5",
@@ -957,18 +969,6 @@
       "author": null,
       "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339=",
-      "rank": 19
-    },
-    {
-      "id": "sky-d8de80a3d045",
-      "source": "sky",
-      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-      "url": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-      "published": "2026-12-08T13:00:00Z",
-      "first_seen": "2026-12-08T21:40:28Z",
-      "author": null,
-      "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7427136.jpg?20261207144512=",
       "rank": 20
     },
     {
