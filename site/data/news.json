@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T14:41:11Z",
+  "generated_at": "2026-12-23T20:22:19Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,30 @@
   ],
   "items": [
     {
+      "id": "f1-9268eebe8cf5",
+      "source": "f1",
+      "title": "Williams’ best and worst moments from 2026",
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+      "published": null,
+      "first_seen": "2026-12-23T20:22:19Z",
+      "author": null,
+      "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+      "image": null,
+      "rank": 1
+    },
+    {
+      "id": "f1-80c2c6239c4a",
+      "source": "f1",
+      "title": "Did pole position prove profitable for bettors in 2026?",
+      "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+      "published": null,
+      "first_seen": "2026-12-23T20:22:19Z",
+      "author": null,
+      "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+      "image": null,
+      "rank": 2
+    },
+    {
       "id": "f1-3dda00457c25",
       "source": "f1",
       "title": "5 of the most dramatic intra-team battle moments of 2026",
@@ -69,7 +93,7 @@
       "author": null,
       "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
       "image": null,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "f1-31858ed87035",
@@ -81,7 +105,7 @@
       "author": null,
       "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
       "image": null,
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "therace-4fa55c2d2128",
@@ -117,7 +141,7 @@
       "author": null,
       "summary": "As the year draws to a close, we asked our writers to give us their take on the 2026 season – from which names performed best to who needs to up their game in 2027.",
       "image": null,
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "f1-2cedfb005548",
@@ -129,7 +153,7 @@
       "author": null,
       "summary": "The Silverstone-based team have had a challenging season, finishing 10th in the 2026 Constructors' Championship.",
       "image": null,
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "autosport-e8b737802cb6",
@@ -153,7 +177,7 @@
       "author": null,
       "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
       "image": null,
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "autosport-9d46aa9abb95",
@@ -201,7 +225,7 @@
       "author": null,
       "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
       "image": null,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "f1-93e57cb6a14c",
@@ -213,7 +237,7 @@
       "author": null,
       "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
       "image": null,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "f1-7d1f2b8d1cc9",
@@ -225,19 +249,7 @@
       "author": null,
       "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
       "image": null,
-      "rank": 8
-    },
-    {
-      "id": "f1-fe4ab408385f",
-      "source": "f1",
-      "title": "The story behind 12 striking images from the 2026 season",
-      "url": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
-      "published": null,
-      "first_seen": "2026-12-21T18:03:13Z",
-      "author": null,
-      "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
-      "image": null,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-feab82bc5718",
@@ -322,18 +334,6 @@
       "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-drivers-group_7436220.jpg?20261217234727=",
       "rank": 1
-    },
-    {
-      "id": "f1-8199b57d5731",
-      "source": "f1",
-      "title": "What Antonelli’s breakthrough F1 title win means to Italy",
-      "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
-      "published": null,
-      "first_seen": "2026-12-20T15:29:52Z",
-      "author": null,
-      "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
-      "image": null,
-      "rank": 10
     },
     {
       "id": "autosport-953fb4e949c3",
