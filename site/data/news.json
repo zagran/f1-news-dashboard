@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T14:39:18Z",
+  "generated_at": "2026-12-24T20:25:16Z",
   "sources": [
     {
       "key": "therace",
@@ -93,7 +93,7 @@
       "author": null,
       "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723=",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-b15017b3317e",
@@ -117,7 +117,7 @@
       "author": null,
       "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-eoy-quiz_7440320.jpg?20261223084351=",
-      "rank": 12
+      "rank": 5
     },
     {
       "id": "sky-ecfe2e7a6c5c",
@@ -333,7 +333,7 @@
       "author": null,
       "summary": null,
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-andy-cowell-aston-martin_7439312.jpg?20261221135555=",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "autosport-6da94788b05a",
@@ -537,7 +537,7 @@
       "author": null,
       "summary": null,
       "image": "https://e0.365dm.com/26/03/1920x1080/skysports-the-f1-show-formula-one_7179666.png?20260302111438=",
-      "rank": 8
+      "rank": 3
     },
     {
       "id": "autosport-20c31eff27cb",
@@ -681,7 +681,7 @@
       "author": null,
       "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking for.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-benedetto-vigna-lewis-hamilton_7435957.jpg?20261217191307=",
-      "rank": 5
+      "rank": 8
     },
     {
       "id": "therace-025c1ec5e70b",
@@ -789,7 +789,7 @@
       "author": null,
       "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gianpiero-lambiase_7433911.jpg?20261215164806=",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-c5981a7d24b6",
@@ -825,7 +825,7 @@
       "author": null,
       "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ferrari-lewis-hamilton_7433769.jpg?20261215140751=",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "sky-503bd117e447",
@@ -837,7 +837,7 @@
       "author": null,
       "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-ferrari_7433455.jpg?20261214232154=",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "sky-181c1b83e437",
@@ -849,7 +849,7 @@
       "author": null,
       "summary": "Ferrari drivers Lewis Hamilton and Charles Leclerc will be \"shocked\" by Fred Vasseur's sudden departure from his role as team principal, according to Martin Brundle.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7433399.jpg?20261214214447=",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "sky-fc283b07f03e",
@@ -861,7 +861,7 @@
       "author": null,
       "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed.",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-ferrari-christian-horner_7433088.jpg?20261214150635=",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sky-9bdde2bb52db",
@@ -960,15 +960,15 @@
       "rank": 1
     },
     {
-      "id": "sky-737f622689c8",
+      "id": "sky-30a3ed70d22f",
       "source": "sky",
-      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
-      "url": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
-      "published": "2026-12-09T06:00:00Z",
-      "first_seen": "2026-12-09T06:19:01Z",
+      "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
+      "url": "https://www.skysports.com/f1/news/12433/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
+      "published": "2026-12-09T18:21:00Z",
+      "first_seen": "2026-12-24T20:25:16Z",
       "author": null,
-      "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances...",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-formula-one-hamilton_7427861.jpg?20261208130414=",
+      "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027.",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lewis-hamilton-charles_7428957.jpg?20261209163025=",
       "rank": 20
     },
     {
