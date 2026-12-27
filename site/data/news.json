@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T18:34:56Z",
+  "generated_at": "2026-12-27T09:07:50Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,18 @@
   ],
   "items": [
     {
+      "id": "therace-dbab1d0425ca",
+      "source": "therace",
+      "title": "What's really behind Haas's multi-million dollar F1 problem",
+      "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/",
+      "published": "2026-12-27T08:58:23Z",
+      "first_seen": "2026-12-27T09:07:50Z",
+      "author": "Edd Straw",
+      "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
+      "rank": 1
+    },
+    {
       "id": "autosport-725771dc42bb",
       "source": "autosport",
       "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
@@ -117,7 +129,7 @@
       "author": "Mark Hughes",
       "summary": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "autosport-5805a0b14335",
@@ -201,7 +213,7 @@
       "author": "The Race Team",
       "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f1-7f4269844491",
@@ -249,7 +261,7 @@
       "author": "Edd Straw",
       "summary": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-94a854b39e93",
@@ -261,7 +273,7 @@
       "author": "The Race Team",
       "summary": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-c9da0c2a5363",
@@ -345,7 +357,7 @@
       "author": "Edd Straw",
       "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-ab5c793aa4d9",
@@ -405,7 +417,7 @@
       "author": "Gary Anderson",
       "summary": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "therace-feab82bc5718",
@@ -417,7 +429,7 @@
       "author": "Samarth Kanal",
       "summary": "F1’s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, “every race” sold out and there was an overall record attendance for races",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458164_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "sky-3e2ee3482213",
@@ -453,7 +465,7 @@
       "author": "Josh Suttill",
       "summary": "A further step in Aston Martin’s F1 reshuffle has been announced with chief strategy officer Andy Cowell departing",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-AS-F1-SGP-10-09-26-545.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-64141b4a5219",
@@ -465,7 +477,7 @@
       "author": "The Race Team",
       "summary": "F1 2026 was full of surprises. Here's our team's view on the biggest ones",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/alonso-red-bull.png",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-3930deabb235",
@@ -513,7 +525,7 @@
       "author": "Josh Suttill",
       "summary": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1416235_HiRes.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "therace-e489a1f092d0",
@@ -525,7 +537,7 @@
       "author": "Samarth Kanal",
       "summary": "There's something personal in Lando Norris's F2 return with his own team. But it might also mark the start of a gold rush, as junior racing bosses tell The Race",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/HVtaUxVWMAER1oS--1-.jpeg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-8e63a2ccbb3f",
@@ -549,7 +561,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/3_GMPPU_Defender-Way_Main-Lobby.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "therace-1013c45cc6c2",
@@ -561,7 +573,7 @@
       "author": "Jon Noble",
       "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1397098_HiRes.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-9cd5533bf563",
@@ -585,7 +597,7 @@
       "author": "Jon Noble",
       "summary": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-51df8dfc8104",
@@ -597,18 +609,6 @@
       "author": null,
       "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "rank": 15
-    },
-    {
-      "id": "therace-5d397286eb8a",
-      "source": "therace",
-      "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake",
-      "url": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
-      "published": "2026-12-17T14:07:30Z",
-      "first_seen": "2026-12-17T14:48:05Z",
-      "author": "The Race Team",
-      "summary": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
       "rank": 15
     },
     {
