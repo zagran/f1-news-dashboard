@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T22:46:31Z",
+  "generated_at": "2026-12-30T11:01:34Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,30 @@
   ],
   "items": [
     {
+      "id": "autosport-a51d474f1e49",
+      "source": "autosport",
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/",
+      "published": "2026-12-30T09:13:33Z",
+      "first_seen": "2026-12-30T11:01:34Z",
+      "author": null,
+      "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example. The Dutchman explained that the performance of…",
+      "image": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "rank": 1
+    },
+    {
+      "id": "therace-721bb313cef0",
+      "source": "therace",
+      "title": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
+      "url": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/",
+      "published": "2026-12-30T09:02:53Z",
+      "first_seen": "2026-12-30T11:01:34Z",
+      "author": "Scott Mitchell-Malm",
+      "summary": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg",
+      "rank": 1
+    },
+    {
       "id": "sky-48dbab64a90f",
       "source": "sky",
       "title": "Ferrari hold talks with Horner and other candidates",
@@ -81,7 +105,7 @@
       "author": "Samarth Kanal",
       "summary": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1253483_HiRes.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-ea35de81a5ac",
@@ -117,7 +141,7 @@
       "author": null,
       "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on the Strip as a Tour de France stage, with the…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "sky-3e2ee3482213",
@@ -141,7 +165,7 @@
       "author": null,
       "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and…",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "therace-b25e7ffa0368",
@@ -153,7 +177,7 @@
       "author": "The Race Team",
       "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "autosport-7888e53b84d1",
@@ -165,7 +189,7 @@
       "author": null,
       "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under…",
       "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f1-32a3451dc0c0",
@@ -201,7 +225,7 @@
       "author": null,
       "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic. Sergio Perez won five grands prix with Red Bull but was dropped…",
       "image": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-53877e79518c",
@@ -225,7 +249,7 @@
       "author": "Samarth Kanal",
       "summary": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460288_HiRes-1.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "therace-a2360b5df0f9",
@@ -237,7 +261,7 @@
       "author": "Josh Suttill",
       "summary": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460498_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-6c149df6ef94",
@@ -249,7 +273,7 @@
       "author": null,
       "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a slow start to the 2026 regulation switch with no podiums…",
       "image": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "sky-ce3b6e001d26",
@@ -321,7 +345,7 @@
       "author": null,
       "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams. The Dutchman had been linked with McLaren – something that was blown rather out of proportion in some…",
       "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-bfa4731ecbbb",
@@ -333,7 +357,7 @@
       "author": null,
       "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become more artificial due to the increased focus on electrical…",
       "image": "https://cdn-1.motorsport.com/images/amp/0o5PwE7Y/s6/charles-leclerc-ferrari-lewis--3.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "therace-dbab1d0425ca",
@@ -345,7 +369,7 @@
       "author": "Edd Straw",
       "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-725771dc42bb",
@@ -357,7 +381,7 @@
       "author": null,
       "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team…",
       "image": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "f1-c7f9cf09b840",
@@ -393,7 +417,7 @@
       "author": null,
       "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as…",
       "image": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "therace-d6c4ed3aa464",
@@ -405,7 +429,7 @@
       "author": "Mark Hughes",
       "summary": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-5805a0b14335",
@@ -417,7 +441,7 @@
       "author": null,
       "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than…",
       "image": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "autosport-0e8b52a395b8",
@@ -429,7 +453,7 @@
       "author": null,
       "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third…",
       "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-d343f0c06e37",
@@ -441,7 +465,7 @@
       "author": null,
       "summary": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start of the year, the all-new technical regulations sharply divided opinion, with drivers and diehard fans…",
       "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-5a054d7c04f4",
@@ -465,7 +489,7 @@
       "author": "The Race Team",
       "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "sky-309956126c34",
@@ -489,7 +513,7 @@
       "author": "Edd Straw",
       "summary": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-94a854b39e93",
@@ -501,7 +525,7 @@
       "author": "The Race Team",
       "summary": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "sky-c9da0c2a5363",
@@ -537,7 +561,7 @@
       "author": "Edd Straw",
       "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "autosport-ab5c793aa4d9",
@@ -549,7 +573,7 @@
       "author": null,
       "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than the likes of Ferrari and Audi. But as impressive as that…",
       "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-e8b737802cb6",
@@ -561,7 +585,7 @@
       "author": null,
       "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold…",
       "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-9d46aa9abb95",
@@ -573,7 +597,7 @@
       "author": null,
       "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the…",
       "image": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "autosport-6df6b145dfa0",
@@ -585,7 +609,7 @@
       "author": null,
       "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really…",
       "image": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "therace-9e7374beba7f",
@@ -597,7 +621,7 @@
       "author": "Gary Anderson",
       "summary": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "therace-feab82bc5718",
@@ -609,7 +633,7 @@
       "author": "Samarth Kanal",
       "summary": "F1’s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, “every race” sold out and there was an overall record attendance for races",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458164_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "autosport-6da94788b05a",
@@ -621,7 +645,7 @@
       "author": null,
       "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin…",
       "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "therace-c8fed1a6c430",
@@ -633,7 +657,7 @@
       "author": "Josh Suttill",
       "summary": "A further step in Aston Martin’s F1 reshuffle has been announced with chief strategy officer Andy Cowell departing",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-AS-F1-SGP-10-09-26-545.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "therace-64141b4a5219",
@@ -645,7 +669,7 @@
       "author": "The Race Team",
       "summary": "F1 2026 was full of surprises. Here's our team's view on the biggest ones",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/alonso-red-bull.png",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "autosport-3930deabb235",
@@ -657,7 +681,7 @@
       "author": null,
       "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-based team entered the new era of regulations…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "sky-2c7383a224ab",
@@ -681,19 +705,7 @@
       "author": null,
       "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time to get up to speed and prepare their cars as…",
       "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
-      "rank": 19
-    },
-    {
-      "id": "therace-cefea28396a4",
-      "source": "therace",
-      "title": "Why Colton Herta failed to crack F1",
-      "url": "https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/",
-      "published": "2026-12-20T09:33:50Z",
-      "first_seen": "2026-12-20T09:38:18Z",
-      "author": "Josh Suttill",
-      "summary": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1416235_HiRes.jpg",
-      "rank": 15
+      "rank": 20
     },
     {
       "id": "autosport-8e63a2ccbb3f",
@@ -705,7 +717,7 @@
       "author": null,
       "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, North Carolina, next to GM’s Charlotte Technical…",
       "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "autosport-9cd5533bf563",
@@ -717,7 +729,7 @@
       "author": null,
       "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight…",
       "image": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "autosport-51df8dfc8104",
@@ -729,7 +741,7 @@
       "author": null,
       "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren…",
       "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "sky-13bc6cd624db",
@@ -753,7 +765,7 @@
       "author": null,
       "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to…",
       "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "autosport-bc95aa0f1af0",
@@ -765,7 +777,7 @@
       "author": null,
       "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated…",
       "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "autosport-004f4403c185",
@@ -777,7 +789,7 @@
       "author": null,
       "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "autosport-c0b7998a8c94",
@@ -789,7 +801,7 @@
       "author": null,
       "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The…",
       "image": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "autosport-7273e2874514",
@@ -801,7 +813,7 @@
       "author": null,
       "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre…",
       "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "autosport-1b4a4db14629",
@@ -813,7 +825,7 @@
       "author": null,
       "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was…",
       "image": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
-      "rank": 28
+      "rank": 29
     },
     {
       "id": "autosport-c917c1e46b5a",
@@ -825,18 +837,6 @@
       "author": null,
       "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a…",
       "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
-      "rank": 29
-    },
-    {
-      "id": "autosport-17da084ea7b4",
-      "source": "autosport",
-      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/",
-      "published": "2026-12-17T08:18:08Z",
-      "first_seen": "2026-12-17T14:48:05Z",
-      "author": null,
-      "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red…",
-      "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
       "rank": 30
     },
     {
