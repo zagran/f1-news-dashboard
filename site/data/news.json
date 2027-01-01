@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T17:52:25Z",
+  "generated_at": "2027-01-01T23:06:45Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,18 @@
   ],
   "items": [
     {
+      "id": "therace-4a2d884ac4a3",
+      "source": "therace",
+      "title": "Formula 1 2027 Race Schedule",
+      "url": "https://www.the-race.com/race-events/event-formula-1/",
+      "published": "2027-01-01T23:00:02Z",
+      "first_seen": "2027-01-01T01:59:43Z",
+      "author": "The Race Team",
+      "summary": null,
+      "image": null,
+      "rank": 1
+    },
+    {
       "id": "f1-1ac2546a1091",
       "source": "f1",
       "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
@@ -82,18 +94,6 @@
       "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
       "image": null,
       "rank": 2
-    },
-    {
-      "id": "therace-4a2d884ac4a3",
-      "source": "therace",
-      "title": "Formula 1 2027 Race Schedule",
-      "url": "https://www.the-race.com/race-events/event-formula-1/",
-      "published": "2027-01-01T17:00:03Z",
-      "first_seen": "2027-01-01T01:59:43Z",
-      "author": "The Race Team",
-      "summary": null,
-      "image": null,
-      "rank": 1
     },
     {
       "id": "autosport-b78327b712d0",
