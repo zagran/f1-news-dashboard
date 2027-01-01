@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T21:28:20Z",
+  "generated_at": "2027-01-01T01:59:43Z",
   "sources": [
     {
       "key": "therace",
@@ -60,6 +60,18 @@
   ],
   "items": [
     {
+      "id": "therace-4a2d884ac4a3",
+      "source": "therace",
+      "title": "Formula 1 2027 Race Schedule",
+      "url": "https://www.the-race.com/race-events/event-formula-1/",
+      "published": "2027-01-01T01:00:03Z",
+      "first_seen": "2027-01-01T01:59:43Z",
+      "author": "The Race Team",
+      "summary": null,
+      "image": null,
+      "rank": 1
+    },
+    {
       "id": "autosport-84f0c0a7099c",
       "source": "autosport",
       "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
@@ -81,7 +93,7 @@
       "author": "Fleur Mealing",
       "summary": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1392331_HiRes.jpg",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-07af003ebaaf",
@@ -129,7 +141,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1408856_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "sky-d9af9f632cfc",
@@ -189,7 +201,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "sky-48dbab64a90f",
@@ -213,7 +225,7 @@
       "author": "Samarth Kanal",
       "summary": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1253483_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "f1-ea35de81a5ac",
@@ -285,7 +297,7 @@
       "author": "The Race Team",
       "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "autosport-7888e53b84d1",
@@ -357,7 +369,7 @@
       "author": "Samarth Kanal",
       "summary": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460288_HiRes-1.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "therace-a2360b5df0f9",
@@ -369,7 +381,7 @@
       "author": "Josh Suttill",
       "summary": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460498_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-6c149df6ef94",
@@ -477,7 +489,7 @@
       "author": "Edd Straw",
       "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-725771dc42bb",
@@ -513,7 +525,7 @@
       "author": "Mark Hughes",
       "summary": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-5805a0b14335",
@@ -573,7 +585,7 @@
       "author": "The Race Team",
       "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sky-309956126c34",
@@ -597,7 +609,7 @@
       "author": "Edd Straw",
       "summary": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "therace-94a854b39e93",
@@ -609,7 +621,7 @@
       "author": "The Race Team",
       "summary": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-c9da0c2a5363",
@@ -645,7 +657,7 @@
       "author": "Edd Straw",
       "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "autosport-ab5c793aa4d9",
@@ -705,18 +717,6 @@
       "author": "Gary Anderson",
       "summary": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
-      "rank": 14
-    },
-    {
-      "id": "therace-feab82bc5718",
-      "source": "therace",
-      "title": "F1 releases final 2026 audience figures - What you need to know",
-      "url": "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/",
-      "published": "2026-12-21T15:23:19Z",
-      "first_seen": "2026-12-21T18:03:13Z",
-      "author": "Samarth Kanal",
-      "summary": "F1’s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, “every race” sold out and there was an overall record attendance for races",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1458164_HiRes.jpg",
       "rank": 15
     },
     {
