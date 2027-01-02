@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-02T03:35:24Z",
+  "generated_at": "2027-01-02T11:01:20Z",
   "sources": [
     {
       "key": "therace",
@@ -60,16 +60,40 @@
   ],
   "items": [
     {
+      "id": "f1-b3fdb87e038e",
+      "source": "f1",
+      "title": "5 things to be excited for in the 2027 F1 season",
+      "url": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+      "published": null,
+      "first_seen": "2027-01-02T11:01:20Z",
+      "author": null,
+      "summary": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store…",
+      "image": null,
+      "rank": 1
+    },
+    {
       "id": "therace-4a2d884ac4a3",
       "source": "therace",
       "title": "Formula 1 2027 Race Schedule",
       "url": "https://www.the-race.com/race-events/event-formula-1/",
-      "published": "2027-01-02T03:00:02Z",
+      "published": "2027-01-02T11:00:02Z",
       "first_seen": "2027-01-01T01:59:43Z",
       "author": "The Race Team",
       "summary": null,
       "image": null,
       "rank": 1
+    },
+    {
+      "id": "therace-37cbdfb9d30e",
+      "source": "therace",
+      "title": "How McLaren lost Lewis Hamilton",
+      "url": "https://www.the-race.com/formula-1/how-mclaren-lost-lewis-hamilton/",
+      "published": "2027-01-02T09:08:52Z",
+      "first_seen": "2027-01-02T11:01:20Z",
+      "author": "The Race Team",
+      "summary": "It felt improbable that Lewis Hamilton would win only one title with a McLaren team that had guided his career. Yet his Mercedes move may be F1's most inspired",
+      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_533344_HiRes.jpg",
+      "rank": 2
     },
     {
       "id": "f1-1ac2546a1091",
@@ -81,7 +105,7 @@
       "author": null,
       "summary": "Ahead of the 2027 campaign, F1.com's Lawrence Barretto shares his five bold predictions for the season ahead.",
       "image": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "f1-c6a49dab046f",
@@ -93,7 +117,7 @@
       "author": null,
       "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
       "image": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "autosport-b78327b712d0",
@@ -129,7 +153,7 @@
       "author": "Josh Suttill",
       "summary": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/XPB_1455472_HiRes.jpg",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "sky-70ce421da1e4",
@@ -165,7 +189,7 @@
       "author": "Fleur Mealing",
       "summary": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1392331_HiRes.jpg",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f1-07af003ebaaf",
@@ -177,7 +201,7 @@
       "author": null,
       "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
       "image": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f1-84d5133bf4f0",
@@ -189,7 +213,7 @@
       "author": null,
       "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
       "image": null,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "autosport-4d4a244ecc40",
@@ -213,7 +237,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1408856_HiRes.jpg",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "sky-d9af9f632cfc",
@@ -273,7 +297,7 @@
       "author": "Scott Mitchell-Malm",
       "summary": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "sky-48dbab64a90f",
@@ -297,7 +321,7 @@
       "author": "Samarth Kanal",
       "summary": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1253483_HiRes.jpg",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "f1-ea35de81a5ac",
@@ -309,7 +333,7 @@
       "author": null,
       "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
       "image": null,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "f1-c027015e07fe",
@@ -321,7 +345,7 @@
       "author": null,
       "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
       "image": null,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "autosport-943231c3d71b",
@@ -369,7 +393,7 @@
       "author": "The Race Team",
       "summary": "What's the worst moment of F1 2026? We asked our team, here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "autosport-7888e53b84d1",
@@ -393,7 +417,7 @@
       "author": null,
       "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
       "image": null,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "f1-4a303d99bd99",
@@ -405,7 +429,7 @@
       "author": null,
       "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship.",
       "image": null,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "autosport-ddfdfbdd2764",
@@ -441,7 +465,7 @@
       "author": "Samarth Kanal",
       "summary": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460288_HiRes-1.jpg",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "therace-a2360b5df0f9",
@@ -453,7 +477,7 @@
       "author": "Josh Suttill",
       "summary": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460498_HiRes.jpg",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "autosport-6c149df6ef94",
@@ -488,18 +512,6 @@
       "first_seen": "2026-12-27T16:26:26Z",
       "author": null,
       "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
-      "image": null,
-      "rank": 9
-    },
-    {
-      "id": "f1-2762c8de1a66",
-      "source": "f1",
-      "title": "Funniest moment and more – F1’s 2026 alternative awards",
-      "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
-      "published": null,
-      "first_seen": "2026-12-27T16:26:26Z",
-      "author": null,
-      "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
       "image": null,
       "rank": 10
     },
@@ -537,7 +549,7 @@
       "author": "Edd Straw",
       "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "autosport-725771dc42bb",
@@ -573,7 +585,7 @@
       "author": "Mark Hughes",
       "summary": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "autosport-5805a0b14335",
@@ -633,7 +645,7 @@
       "author": "The Race Team",
       "summary": "We asked our team for their best moment of F1 2026. Here's what they said",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1418583_HiRes.jpg",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "sky-309956126c34",
@@ -657,7 +669,7 @@
       "author": "Edd Straw",
       "summary": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "therace-94a854b39e93",
@@ -669,7 +681,7 @@
       "author": "The Race Team",
       "summary": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
       "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "sky-c9da0c2a5363",
@@ -694,18 +706,6 @@
       "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-max-verstappen_7394380.jpg?20261101232351=",
       "rank": 8
-    },
-    {
-      "id": "therace-4fa55c2d2128",
-      "source": "therace",
-      "title": "What went wrong for Oscar Piastri - and what he's doing about it",
-      "url": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/",
-      "published": "2026-12-23T09:52:00Z",
-      "first_seen": "2026-12-23T14:41:11Z",
-      "author": "Edd Straw",
-      "summary": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
-      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-LVGP-20-11-26-5246.jpg",
-      "rank": 15
     },
     {
       "id": "autosport-ab5c793aa4d9",
