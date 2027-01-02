@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T23:06:45Z",
+  "generated_at": "2027-01-02T03:35:24Z",
   "sources": [
     {
       "key": "therace",
@@ -64,7 +64,7 @@
       "source": "therace",
       "title": "Formula 1 2027 Race Schedule",
       "url": "https://www.the-race.com/race-events/event-formula-1/",
-      "published": "2027-01-01T23:00:02Z",
+      "published": "2027-01-02T03:00:02Z",
       "first_seen": "2027-01-01T01:59:43Z",
       "author": "The Race Team",
       "summary": null,
